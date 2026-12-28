@@ -73,20 +73,15 @@ section{scroll-margin-top:74px}
 .sec-sub{font-size:13.5px;color:var(--muted)}
 
 /* ---------- map ---------- */
-.map-card{margin-top:14px;background:#e9eae3;border-radius:18px;overflow:hidden;border:1px solid #dde0d7}
-.map-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.map-svg{display:block;width:100%;min-width:620px;height:auto}
+.map-card{margin:14px auto 0;max-width:560px;background:#e9eae3;border-radius:18px;overflow:hidden;border:1px solid #dde0d7}
+.map-svg{display:block;width:100%;height:auto}
 .map-svg text{font-family:var(--font)}
-.m-zonet{font-size:15px;font-weight:800;fill:#36533f}
-.m-zonek{font-size:10.5px;font-weight:600;fill:#70877a}
-.m-cn{font-size:14px;font-weight:800;fill:#22302c}
-.m-kr{font-size:10.5px;font-weight:600;fill:#7b8580}
-.m-st{font-size:10.5px;font-weight:600;fill:#6d7680}
-.m-river{font-size:15px;font-weight:800;fill:#4a7893}
-.m-riverk{font-size:11px;font-weight:600;fill:#5c88a1}
-.m-north{font-size:12px;font-weight:700;fill:#7c837e}
-.map-mobile-hint{display:none;padding:9px 16px 0;font-size:12px;color:var(--muted);text-align:right}
-.map-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:12px 18px 14px;font-size:13px;color:var(--ink-soft);font-weight:600;background:#f1f2ec;border-top:1px solid #e0e3da}
+.m-zonet{font-size:13.5px;font-weight:800;fill:#36533f}
+.m-cn{font-size:12.5px;font-weight:800;fill:#22302c}
+.m-st{font-size:10px;font-weight:600;fill:#6d7680}
+.m-river{font-size:11.5px;font-weight:800;fill:#4a7893}
+.m-north{font-size:11px;font-weight:700;fill:#7c837e}
+.map-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px 16px 12px;font-size:12px;color:var(--ink-soft);font-weight:600;background:#f1f2ec;border-top:1px solid #e0e3da}
 .legend-item{display:inline-flex;align-items:center;gap:6px}
 .legend-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
 
@@ -265,7 +260,6 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
   .fact-v{margin-top:0;font-size:15.5px}
   .sec-head{margin-top:38px}
   .sec-title{font-size:21px}
-  .map-mobile-hint{display:block}
   .t-fig .ph{aspect-ratio:16/10}
   .day{margin-top:50px}
   .day-no{width:52px;height:52px;font-size:23px}
@@ -279,8 +273,9 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
   .tips{grid-template-columns:1fr}
   .meal-name{font-size:15.5px}
   .meal-p{font-size:13.5px}
-  .meal{grid-template-columns:minmax(0,1fr) 104px;gap:8px 10px}
-  .meal-fig figcaption{font-size:10px}
+  .meal{grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "fig" "rest";gap:10px}
+  .meal-fig .ph{aspect-ratio:16/9}
+  .meal-fig figcaption{font-size:11px}
   .altplan{padding:16px 14px 14px;border-radius:14px}
   .altplan-title{font-size:19px}
   .altplan-body p{font-size:14px}
@@ -309,7 +304,6 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
       <a href="#day2">Day 2</a>
       <a href="#day3">Day 3</a>
       <a href="#day4">Day 4</a>
-      <a href="#addresses">速查</a>
     </nav>
   </div>
 </header>
@@ -425,118 +419,80 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
       <span class="sec-sub">示意图（非精确导航地图）</span>
     </div>
     <div class="map-card">
-      <div class="map-mobile-hint">← 左右滑动查看完整地图 →</div>
-      <div class="map-scroll">
-        <svg class="map-svg" viewBox="0 0 720 612" role="img" aria-label="首尔行程区域示意图：钟路·景福宫、首尔站·明洞、江南·清潭三个片区，汉江位于中下部，仁川机场位于市区西侧">
-          <!-- 钟路 · 景福宫 -->
-          <rect x="236" y="12" width="436" height="246" rx="16" fill="#d5e0d3" opacity=".92"/>
-          <text x="254" y="38" class="m-zonet">钟路 · 景福宫</text>
-          <text x="372" y="38" class="m-zonek">종로 · 경복궁</text>
-          <g fill="none" stroke="#3d6b57" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
-            <path d="M360 88 L500 88 L512 160 L452 214"/>
-            <path d="M360 88 L390 174 L452 214 L590 214"/>
-          </g>
-          <g stroke="#f6f6f1" stroke-width="2">
-            <circle cx="360" cy="88" r="6.5" fill="#3d6b57"/>
-            <circle cx="500" cy="88" r="6.5" fill="#3d6b57"/>
-            <circle cx="390" cy="174" r="6.5" fill="#3d6b57"/>
-            <circle cx="512" cy="160" r="6.5" fill="#3d6b57"/>
-            <circle cx="452" cy="214" r="6.5" fill="#3d6b57"/>
-            <circle cx="590" cy="214" r="6.5" fill="#3d6b57"/>
-          </g>
-          <text x="360" y="60" text-anchor="middle" class="m-cn">景福宫</text>
-          <text x="360" y="74" text-anchor="middle" class="m-kr">경복궁</text>
-          <text x="500" y="60" text-anchor="middle" class="m-cn">北村</text>
-          <text x="500" y="74" text-anchor="middle" class="m-kr">북촌한옥마을</text>
-          <text x="374" y="170" text-anchor="end" class="m-cn">光化门</text>
-          <text x="374" y="185" text-anchor="end" class="m-kr">광화문</text>
-          <text x="528" y="156" class="m-cn">仁寺洞</text>
-          <text x="528" y="171" class="m-kr">인사동 · 쌈지길</text>
-          <text x="452" y="238" text-anchor="middle" class="m-cn">清溪川</text>
-          <text x="452" y="252" text-anchor="middle" class="m-kr">청계천</text>
-          <text x="590" y="186" text-anchor="middle" class="m-cn">广藏市场</text>
-          <text x="590" y="200" text-anchor="middle" class="m-kr">광장시장</text>
+      <svg class="map-svg" viewBox="0 0 480 400" role="img" aria-label="首尔行程区域示意图：钟路·景福宫、首尔站·明洞、江南·清潭三个片区，汉江位于中下部，仁川机场位于西侧">
+        <!-- 钟路 · 景福宫 -->
+        <rect x="110" y="10" width="362" height="178" rx="14" fill="#d5e0d3" opacity=".92"/>
+        <text x="124" y="30" class="m-zonet">钟路 · 景福宫</text>
+        <g fill="none" stroke="#3d6b57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+          <path d="M178 62 L282 58 L318 108 L270 158"/>
+          <path d="M178 62 L196 122 L270 158 L372 156"/>
+        </g>
+        <g stroke="#f6f6f1" stroke-width="1.8">
+          <circle cx="178" cy="62" r="5.5" fill="#3d6b57"/>
+          <circle cx="282" cy="58" r="5.5" fill="#3d6b57"/>
+          <circle cx="196" cy="122" r="5.5" fill="#3d6b57"/>
+          <circle cx="318" cy="108" r="5.5" fill="#3d6b57"/>
+          <circle cx="270" cy="158" r="5.5" fill="#3d6b57"/>
+          <circle cx="372" cy="156" r="5.5" fill="#3d6b57"/>
+        </g>
+        <text x="178" y="46" text-anchor="middle" class="m-cn">景福宫</text>
+        <text x="282" y="44" text-anchor="middle" class="m-cn">北村</text>
+        <text x="182" y="118" text-anchor="end" class="m-cn">光化门</text>
+        <text x="332" y="104" class="m-cn">仁寺洞</text>
+        <text x="270" y="176" text-anchor="middle" class="m-cn">清溪川</text>
+        <text x="372" y="140" text-anchor="middle" class="m-cn">广藏市场</text>
 
-          <!-- 汉江 -->
-          <path d="M -10 462 C 120 484 230 446 360 466 C 480 486 590 476 730 446" fill="none" stroke="#c2d8e3" stroke-width="34"/>
-          <path d="M -10 454 C 120 476 230 438 360 458 C 480 478 590 468 730 438" fill="none" stroke="#a9c6d6" stroke-width="1.5" opacity=".6"/>
-          <text x="316" y="472" text-anchor="end" class="m-river">汉江</text>
-          <text x="324" y="472" class="m-riverk">한강</text>
+        <!-- 首尔站 · 明洞 -->
+        <rect x="14" y="198" width="288" height="100" rx="14" fill="#ecdcd9" opacity=".92"/>
+        <text x="26" y="216" class="m-zonet" style="fill:#7a3d46">首尔站 · 明洞</text>
+        <path d="M56 252 L128 276 L166 252 L236 224" fill="none" stroke="#9c4a55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".95"/>
+        <g stroke="#f6f6f1" stroke-width="1.8">
+          <circle cx="56" cy="252" r="5.5" fill="#9c4a55"/>
+          <circle cx="128" cy="276" r="5.5" fill="#9c4a55"/>
+          <circle cx="166" cy="252" r="5.5" fill="#9c4a55"/>
+          <circle cx="236" cy="224" r="5.5" fill="#9c4a55"/>
+        </g>
+        <text x="56" y="238" text-anchor="middle" class="m-cn">首尔站 · 酒店</text>
+        <text x="128" y="294" text-anchor="middle" class="m-cn">南大门</text>
+        <text x="152" y="244" text-anchor="end" class="m-cn">明洞</text>
+        <text x="248" y="220" class="m-cn">南山塔</text>
 
-          <!-- 北 -->
-          <g transform="translate(42 42)">
-            <path d="M0 24 V-8 M0 -8 L-6 3 M0 -8 L6 3" stroke="#7c837e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text x="0" y="-14" text-anchor="middle" class="m-north">北</text>
-          </g>
+        <!-- 汉江 -->
+        <path d="M -8 316 C 80 330 160 308 240 320 C 320 332 400 326 488 310" fill="none" stroke="#c2d8e3" stroke-width="18"/>
+        <text x="332" y="331" text-anchor="middle" class="m-river">汉江</text>
 
-          <!-- 机场 -->
-          <circle cx="42" cy="340" r="14" fill="#8a6a34" opacity=".15"/>
-          <circle cx="42" cy="340" r="7" fill="#8a6a34"/>
-          <text x="42" y="366" text-anchor="middle" class="m-cn" style="font-size:13px">仁川机场</text>
-          <text x="42" y="381" text-anchor="middle" class="m-kr">인천공항 T2</text>
-          <text x="42" y="395" text-anchor="middle" class="m-st" style="font-size:10px">市区西侧</text>
+        <!-- 北 -->
+        <g transform="translate(30 34)">
+          <path d="M0 20 V-6 M0 -6 L-5 3 M0 -6 L5 3" stroke="#7c837e" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="0" y="-11" text-anchor="middle" class="m-north">北</text>
+        </g>
 
-          <!-- 首尔站 · 明洞 -->
-          <rect x="84" y="286" width="440" height="150" rx="16" fill="#ecdcd9" opacity=".92"/>
-          <text x="102" y="310" class="m-zonet" style="fill:#7a3d46">首尔站 · 明洞</text>
-          <text x="208" y="310" class="m-zonek" style="fill:#96646c">서울역 · 명동</text>
-          <path d="M138 356 L228 386 L322 360 L432 312" fill="none" stroke="#9c4a55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".95"/>
-          <g stroke="#f6f6f1" stroke-width="2">
-            <circle cx="138" cy="356" r="6.5" fill="#9c4a55"/>
-            <circle cx="228" cy="386" r="6.5" fill="#9c4a55"/>
-            <circle cx="322" cy="360" r="6.5" fill="#9c4a55"/>
-            <circle cx="432" cy="312" r="6.5" fill="#9c4a55"/>
-          </g>
-          <text x="138" y="328" text-anchor="middle" class="m-cn">首尔站 · 酒店</text>
-          <text x="138" y="342" text-anchor="middle" class="m-kr">서울역 · 호텔</text>
-          <text x="228" y="410" text-anchor="middle" class="m-cn">南大门市场</text>
-          <text x="228" y="424" text-anchor="middle" class="m-kr">남대문시장</text>
-          <text x="306" y="342" text-anchor="end" class="m-cn">明洞</text>
-          <text x="306" y="356" text-anchor="end" class="m-kr">명동</text>
-          <text x="448" y="308" class="m-cn">南山塔</text>
-          <text x="448" y="322" class="m-kr">남산서울타워</text>
+        <!-- 机场 -->
+        <circle cx="52" cy="104" r="11" fill="#8a6a34" opacity=".15"/>
+        <circle cx="52" cy="104" r="5.5" fill="#8a6a34"/>
+        <text x="52" y="126" text-anchor="middle" class="m-cn" style="font-size:11.5px">仁川机场 T2</text>
 
-          <!-- 江南 · 清潭 -->
-          <rect x="380" y="502" width="324" height="100" rx="14" fill="#d3deea" opacity=".92"/>
-          <text x="398" y="522" class="m-zonet" style="fill:#3a5a80">江南 · 清潭</text>
-          <text x="478" y="522" class="m-zonek" style="fill:#6d84a0">강남 · 청담</text>
-          <path d="M452 572 L596 572" fill="none" stroke="#3f6b9e" stroke-width="3.5" stroke-linecap="round"/>
-          <g stroke="#f6f6f1" stroke-width="2">
-            <circle cx="452" cy="572" r="6.5" fill="#3f6b9e"/>
-            <circle cx="596" cy="572" r="6.5" fill="#3f6b9e"/>
-          </g>
-          <text x="452" y="540" text-anchor="middle" class="m-kr">청담역</text>
-          <text x="452" y="555" text-anchor="middle" class="m-cn">清潭站</text>
-          <text x="596" y="540" text-anchor="middle" class="m-kr">청담루틴의원</text>
-          <text x="596" y="555" text-anchor="middle" class="m-cn">Lutin 皮肤科</text>
-        </svg>
-      </div>
+        <!-- 江南 · 清潭 -->
+        <rect x="244" y="340" width="228" height="56" rx="12" fill="#d3deea" opacity=".92"/>
+        <text x="256" y="356" class="m-zonet" style="fill:#3a5a80">江南 · 清潭</text>
+        <path d="M296 386 L414 386" fill="none" stroke="#3f6b9e" stroke-width="3" stroke-linecap="round"/>
+        <g stroke="#f6f6f1" stroke-width="1.8">
+          <circle cx="296" cy="386" r="5.5" fill="#3f6b9e"/>
+          <circle cx="414" cy="386" r="5.5" fill="#3f6b9e"/>
+        </g>
+        <text x="296" y="374" text-anchor="middle" class="m-cn" style="font-size:11.5px">清潭站</text>
+        <text x="414" y="374" text-anchor="middle" class="m-cn" style="font-size:11.5px">Lutin 皮肤科</text>
+      </svg>
       <div class="map-legend">
         <span class="legend-item"><i class="legend-dot" style="background:#8a6a34"></i>1/1 机场 → 清潭 → 南大门</span>
         <span class="legend-item"><i class="legend-dot" style="background:#9c4a55"></i>1/2 明洞 · 南大门</span>
         <span class="legend-item"><i class="legend-dot" style="background:#3d6b57"></i>1/3 钟路 · 景福宫</span>
-        <span class="legend-item"><i class="legend-dot" style="background:#3f6b9e"></i>1/1 清潭医美</span>
       </div>
     </div>
   </section>
 
   <!-- ================= DAYS (rendered by JS) ================= -->
   <div id="days"></div>
-
-  <!-- ================= QUICK ADDRESSES ================= -->
-  <section id="addresses" data-nav>
-    <div class="sec-head">
-      <h2 class="sec-title">韩文地址 &amp; 退税速查</h2>
-      <span class="sec-sub">点击地址即可复制；徽标为退税情况，打车时直接出示给司机</span>
-    </div>
-    <div class="addr-list" id="addrList"></div>
-    <div class="tips">
-      <div class="tip"><b>退税规则（2026 现行）</b><span>单笔满 ₩15,000、需护照原件；即时退税单笔 &lt; ₩100 万、每人累计 ≤ ₩500 万。离境时在仁川 T2 出发层 3 层 F·G 值机区附近的自助退税机办理（24 小时）。</span></div>
-      <div class="tip"><b>旅游咨询 · 1330</b><span>韩国旅游咨询热线，24 小时，提供中文服务；退税/医疗纠纷也可咨询。</span></div>
-      <div class="tip"><b>紧急电话</b><span>报警 112 · 火警与急救 119 · 护照遗失联系中国驻韩国大使馆。</span></div>
-      <div class="tip"><b>打车出示</b><span>复制韩文地址后直接给司机看，或粘贴到 Naver Map / Kakao Map 搜索。</span></div>
-    </div>
-  </section>
 
   <footer class="footer">
     <p>首尔冬日之旅 · 2027.01.01 – 01.04 · 大连 ⇄ 首尔 · 4天3夜</p>
@@ -628,7 +584,7 @@ const TRIP = {
     {
       id: 'day1', no: '01', date: '01.01 · 周五', accent: '#8a6a34',
       title: '抵达首尔 · 机场 → 酒店 → 清潭医美',
-      sub: '11:00 大连起飞，13:15 落地仁川 T2；17:00 清潭 Lutin 皮肤科（超声刀 + 肉毒）；晚餐三选一，都不辣，含一家江南韩定食。',
+      sub: '11:00 大连起飞 · 13:15 仁川 T2 落地 · 17:00 清潭 Lutin 皮肤科 · 晚餐三选一（都不辣）',
       items: [
         {
           time: '13:15',
@@ -636,10 +592,9 @@ const TRIP = {
           kr: '인천국제공항 제2여객터미널',
           cost: {label: '去程 · 大连 → 首尔', krw: '11:00 起飞（北京时间）', cny: '13:15 落地（韩国时间）', note: '飞行约 1 小时 15 分，时差 +1 小时'},
           body: [
-            P('', '大连周水子国际机场（다롄 저우수이쯔 국제공항）11:00 起飞，13:15 落地仁川国际机场 T2。跟随「도착 Arrival」指示乘穿梭列车或步行至入境审查，取行李、过海关，预计 14:10–14:30 出关。'),
-            P('提前准备：', '飞机上填好入境卡（或提前完成电子入境申报）；护照、酒店英文/韩文地址、返程机票截图放在手机相册，入境和退税都会用到。'),
-            ADDR('인천국제공항 제2여객터미널', '인천광역시 중구 공항로 272', {station: '机场铁路 인천공항2터미널역 位于 T2 地下 1 层'}),
-            SMALL('T2 入境后到交通中心（地下 1 层）乘机场铁路或机场巴士。'),
+            P('', '大连周水子机场（다롄 저우수이쯔 국제공항）11:00 起飞，13:15 落地仁川 T2，取行李后约 14:10–14:30 出关。'),
+            P('提前准备：', '飞机上填好入境卡；护照、酒店韩文地址、返程机票截图存手机相册。'),
+            ADDR('인천국제공항 제2여객터미널', '인천광역시 중구 공항로 272', {station: '机场铁路 인천공항2터미널역 在 T2 地下 1 层'}),
           ],
           photo: 'airport_t2',
           cap: '仁川国际机场航站楼内景（示意）',
@@ -648,13 +603,13 @@ const TRIP = {
           time: '14:30',
           title: '机场 → 首尔站 · 酒店入住',
           kr: '공항철도 인천공항2터미널역 → 서울역 · 포포인츠 호텔',
-          cost: {label: 'AREX 一般列车 · 每人', krw: '约 ₩5,350', cny: '', note: 'T-money 直接刷卡进站；2 人约 ₩10,700'},
+          cost: {label: 'AREX 一般列车 · 每人', krw: '约 ₩5,350', cny: '', note: 'T-money 直接刷卡进站，2 人约 ₩10,700'},
           body: [
-            TRA('推荐 · 机场铁路 AREX 一般列车（공항철도 일반열차）：인천공항2터미널역(仁川机场2号航站楼站) → 서울역(首尔站)，约 66 分钟，5–10 分钟一班；14:30–14:45 上车，约 15:40–15:55 到酒店。',
-                '备选 · 6001 路机场巴士（공항리무진 6001）：T2 地下 1 层 29 号乘车区 → 서울역버스환승센터(首尔站巴士换乘中心)，约 80 分钟，₩17,000/人（先在售票处/自助机买票）。'),
-            P('到酒店：', '首尔站 12 号出口（서울역 12번 출구）旁有地下连接通道直达酒店 B2/B1，步行约 3–8 分钟（通道 06:00–23:00 开放）；乘电梯到 19 层大堂办理入住，先放行李。元旦当天路况通常较顺畅。'),
+            TRA('机场铁路 AREX 一般列车（공항철도 일반열차）：인천공항2터미널역(仁川机场2号航站楼站) → 서울역(首尔站)，约 66 分钟，5–10 分钟一班；14:30–14:45 上车。',
+                '备选 · 6001 路机场巴士（공항리무진 6001）：T2 地下 1 层 29 号乘车区 → 서울역버스환승센터(首尔站巴士换乘中心)，约 80 分钟，₩17,000/人。'),
+            P('到酒店：', '首尔站 12 号出口（서울역 12번 출구）地下通道直达酒店 B2/B1，步行 3–8 分钟；19 层大堂办入住。'),
             ADDR('포포인츠 바이 쉐라톤 조선, 서울역', '서울 용산구 한강대로 366', {station: '서울역 12번 출구 地下通道直达（约 3 分钟）'}),
-            SMALL('Four Points by Sheraton Josun, Seoul Station · 大堂在 19 层 · 酒店楼下有 GS25/CU、星巴克、Olive Young 与乐天玛特。'),
+            SMALL('Four Points by Sheraton Josun, Seoul Station · 大堂在 19 层'),
           ],
           photo: 'seoul_station',
           cap: '首尔站旧站房夜景（示意）',
@@ -664,11 +619,10 @@ const TRIP = {
           title: '前往清潭 · Lutin 皮肤科',
           kr: '청담루틴의원 (Lutin Clinic)',
           body: [
-            P('', '在酒店放好行李后出发，留足 30–40 分钟缓冲，到店先在前台报预约姓名并出示护照。'),
-            TRA('推荐 · 出租车：酒店门口 → 청담루틴의원（학동로 501），约 30–45 分钟（周五下午可能拥堵，元旦当天通常较顺畅），₩15,000–22,000；两人平摊更省时。',
-                '地铁备选：서울역(首尔站, 1 号线) → 종로3가역(钟路3街站, 换 3 号线) → 고속터미널역(高速巴士客运站, 换 7 号线) → 청담역(清潭站) 9 号出口，步行约 2–3 分钟（路线见下一站的两张路线图）；全程约 45 分钟。'),
-            P('预约信息：', '1 月 1 日（周五）17:00，项目为超声刀（美刀 / 울쎄라）+ 肉毒（보톡스）。'),
-            P('时间紧的备选：', '若出关晚于 14:40，到酒店后先把行李寄存前台、16:00 直接打车去诊所，治疗结束后再回酒店办入住。'),
+            P('', '放好行李后出发，留 30–40 分钟缓冲；到店报预约姓名并出示护照。'),
+            TRA('出租车：酒店 → 청담루틴의원（학동로 501），约 30–45 分钟，₩15,000–22,000。',
+                '地铁：서울역(首尔站, 1 号线) → 종로3가역(钟路3街站, 换 3 号线) → 고속터미널역(高速巴士客运站, 换 7 号线) → 청담역(清潭站) 9 号出口，约 45 分钟。'),
+            P('时间紧的话：', '若 14:40 后才出关，行李寄存前台，16:00 直接打车去诊所，回来再办入住。'),
           ],
         },
         {
@@ -676,15 +630,15 @@ const TRIP = {
           title: '清潭 Lutin 皮肤科 · 超声刀 + 肉毒',
           kr: '청담루틴의원 · 울쎄라 + 보톡스',
           body: [
-            P('', '已预约 17:00。到店流程：前台登记 → 咨询与敷麻（约 20–30 分钟）→ 超声刀 → 肉毒 → 冷敷镇静，预计 60–90 分钟结束。'),
+            P('', '已预约 17:00（1 月 1 日周五），项目：超声刀（울쎄라）+ 肉毒（보톡스），全程约 60–90 分钟。'),
             ADDR('청담루틴의원', '서울 강남구 학동로 501, 5층', {station: '청담역(清潭站, 7 号线) 9 号出口（或 10 号出口）步行约 1–3 分钟 · ☎ +82 2-3445-0888'}),
-            P('找路 · 路线指示图：', '从清潭站 9 号出口（9 출입구）出来，按下面两张图里的红箭头方向走，步行约 2–3 分钟；玻璃电梯口和弧形建筑是地标。如仍找不到，可把下方韩文地址给路人或司机看。'),
+            P('找路 · 路线指示图：', '清潭站 9 号出口（9 출입구）出来，按红箭头方向走，步行约 2–3 分钟。'),
             GALLERY(
               {photo: 'clinic_route2', cap: '路线图 ①：清潭站 9 号出口旁，按红箭头方向进楼'},
               {photo: 'clinic_route1', cap: '路线图 ②：沿弧形建筑走到拐角，按红箭头右转'}
             ),
-            P('术后小贴士：', '24 小时内不饮酒、不蒸桑拿/汗蒸、不做剧烈运动；肉毒后 4–6 小时不平躺、不揉按注射部位；超声刀后一周内加强保湿与防晒，避免过烫、辛辣饮食。具体以医生嘱咐为准。'),
-            SMALL('营业时间：周一至周五 10:00–20:00（周五正常营业）；元旦门诊时间以预约为准；地址位于三和 Wise 大厦 5 层。'),
+            P('术后小贴士：', '24 小时内不饮酒、不桑拿、不剧烈运动；肉毒后 4–6 小时不平躺、不揉按；超声刀后注意保湿防晒。遵医嘱。'),
+            SMALL('周一至周五 10:00–20:00（元旦以预约为准）· 三和 Wise 大厦 5 层'),
           ],
         },
         {
@@ -692,23 +646,20 @@ const TRIP = {
           title: '晚餐 · 不辣三选一（含江南韩定食）',
           kr: '저녁 · 만족오향족발 / 이문설농탕 / 노랑저고리',
           body: [
-            P('', '从清潭打车出发，三家都不辣：A 在市厅（离酒店 1 站地铁）、B 在钟阁（离首尔站 2 站地铁），这两家在回酒店顺路上；C 是诊所附近的江南韩定食，适合想坐下来好好吃一顿。治疗 18:30 左右结束的话，19:00–19:15 可到店；三家最晚 21:00–21:30 打烊，时间够用。'),
+            P('', '三家都不辣：A 市厅、B 钟阁（回酒店顺路）；C 在诊所附近，适合坐下来好好吃。19:00–19:15 可到店。'),
             MEAL([
               {
                 name: '满足五香猪脚 · 市厅本店',
                 kr: '만족오향족발 시청본점',
                 note: '不辣 · 离酒店最近',
                 img: 'm_jokbal', imgCap: '五香猪脚（족발，示意）',
-                desc: [
-                  '米其林必比登推荐的五香猪脚，卤香软糯、不辣（点「오향족발」，不要选辣味半半）。点「中」份 2–3 人吃刚好，附送年糕饺子汤。',
-                  '就在市厅站 8 号出口旁，吃完打车 5 分钟或步行约 15 分钟回酒店，是治疗结束后的最省力选择。',
-                ],
-                tra: ['从 청담루틴의원 打车约 20–30 分钟（₩14,000–18,000）；回酒店打车约 5 分钟（₩5,000），或步行约 15 分钟。'],
+                desc: ['米其林必比登五香猪脚，卤香软糯不辣（点「오향족발」，别选辣味半半），中份 2–3 人；市厅站 8 号出口旁，吃完打车 5 分钟回酒店。'],
+                tra: ['从诊所打车 20–30 分钟（₩14,000–18,000）；回酒店打车 5 分钟。'],
                 addr: ADDR('만족오향족발 시청본점', '서울 중구 서소문로 134-7', {station: '시청역(市厅站) 8 号出口 步行约 1 分钟 · ☎ 02-753-4755'}),
                 food: {
                   score: [['携程', '4.5'], ['小红书', '米其林猪蹄热推']],
                   price: '오향족발 中 ₩39,000（2–3 人）· 人均约 ₩25,000',
-                  book: '建议电话预约 02-753-4755；不约则现场取号，19:00 后可能排 20–40 分钟；22:00 打烊（L.O. 21:00）',
+                  book: '可电话预约 02-753-4755；19:00 后可能排 20–40 分钟；22:00 打烊（L.O. 21:00）',
                   xhs: [
                     {t: '五香味猪蹄 yyds', u: 'https://www.xiaohongshu.com/discovery/item/616abb23000000000102de41'},
                     {t: '米其林猪蹄必吃', u: 'https://www.xiaohongshu.com/discovery/item/64884cfc0000000013009fb4'},
@@ -720,16 +671,13 @@ const TRIP = {
                 kr: '이문설농탕',
                 note: '不辣 · 1904 年老店',
                 img: 'm_seolleongtang', imgCap: '雪浓汤（설렁탕，示意）',
-                desc: [
-                  '1904 年开业的牛骨雪浓汤老店（米其林指南入选），汤色奶白、完全不辣，汤里已配米饭和细面；桌上萝卜泡菜、泡菜自助取。',
-                  '离钟阁站 3-1 号出口约 4 分钟；从首尔站坐 1 号线 2 站（시청역 过 1 站）到 종각역，回酒店也方便。',
-                ],
-                tra: ['从 청담루틴의원 打车约 20–30 分钟（₩14,000–18,000）；回酒店在 종각역 乘 1 号线 2 站到 서울역（约 5 分钟）。'],
+                desc: ['1904 年开业的牛骨雪浓汤（米其林指南入选），汤色奶白、不辣，汤里配米饭和细面。'],
+                tra: ['从诊所打车 20–30 分钟；回酒店：종각역 乘 1 号线 2 站到 서울역。'],
                 addr: ADDR('이문설농탕', '서울 종로구 우정국로 38-13, 1층', {station: '종각역(钟阁站, 1 号线) 3-1 号出口 步行约 4 分钟 · ☎ 02-733-6526'}),
                 food: {
                   score: [['米其林', '指南入选（Selected）'], ['小红书', '百年雪浓汤热推']],
                   price: '설농탕 ₩15,000 · 특 ₩18,000 · 도가니탕 ₩18,000',
-                  book: '不接受预约，现场排队；周一至周六 08:00–15:00、16:30–21:00（周日/假日 16:30–20:00，L.O. 提前 30 分钟）；元旦营业时间请先电话确认',
+                  book: '不接受预约；周一至周六 08:00–15:00、16:30–21:00（周日/假日 16:30–20:00）；元旦先电话确认',
                   xhs: [
                     {t: '首尔米其林餐厅探访·里门雪浓汤', u: 'https://www.xiaohongshu.com/discovery/item/6699dc9d000000000302725e'},
                     {t: '开了 100 多年的雪浓汤', u: 'https://www.xiaohongshu.com/discovery/item/62768f21000000002103a021'},
@@ -741,20 +689,17 @@ const TRIP = {
                 kr: '노랑저고리 강남점',
                 note: '韩定食 · 有包间 · 可预约',
                 img: 'm_hanjeongsik', imgCap: '韩定食一桌（한상，示意）',
-                desc: [
-                  '在江南开了 20 多年的韩定食老店，韩屋风格装修，有大厅和 6 个独立包间；一份「한상」就是满满一桌：主菜 + 大酱汤 + 多碟小菜 + 米饭和锅巴汤，口味温和不辣，适合想吃一顿正式韩餐的时候。',
-                  '离清潭 Lutin 皮肤科最近（打车约 10–15 分钟），강남역 9 号出口步行 3 分钟；招牌是 보리굴비한상（烤半干黄花鱼），也可以把米饭换成牛油果明太子拌饭。小红书暂无专门笔记，口碑主要看 Naver（评论 9,800+）。',
-                ],
-                tra: ['从 청담루틴의원 打车约 10–15 分钟（₩7,000–9,000）；吃完打车回 서울역 酒店约 20–30 分钟（₩14,000–18,000）。'],
+                desc: ['开了 20 多年的江南韩定食，韩屋装修、有包间；一份「한상」含主菜、大酱汤、小菜和锅巴汤，口味温和不辣，招牌 보리굴비한상。'],
+                tra: ['从诊所打车 10–15 分钟（₩7,000–9,000）；回酒店打车 20–30 分钟。'],
                 addr: ADDR('노랑저고리 강남점', '서울 서초구 서초대로73길 9 타임빌딩 5층', {station: '강남역(江南站, 2 号线/新盆唐线) 9 号出口 步行约 3 分钟 · ☎ 02-534-5300'}),
                 food: {
                   score: [['Naver', '评分约 4.5 · 评论 9,800+'], ['首尔市', 'Visit Seoul 收录']],
-                  price: '점심 한상 ₩21,000 · 저녁 한상 ₩26,000 · 보리굴비한상 ₩27,000 · 노랑 코스 ₩54,000（均为每人价，以最新菜单为准）',
-                  book: '建议提前预约：Naver 예약 或电话 02-534-5300（可订包间）；每天 11:00–21:30（L.O. 20:30 左右），春节/中秋当天可能休息',
+                  price: '점심 한상 ₩21,000 · 저녁 한상 ₩26,000 · 보리굴비한상 ₩27,000 · 노랑 코스 ₩54,000（每人）',
+                  book: '建议 Naver 예약 或电话 02-534-5300（可订包间）；每天 11:00–21:30（L.O. 20:30）',
                 },
               },
-            ], '三选一 · A/B 不辣且回酒店顺路；C 是诊所附近的韩定食（可预约、有包间）'),
-            SMALL('元旦当天三家营业时间都可能有调整，出发前用 Naver Map 确认；若都休息，酒店楼下有便利店、Olive Young 和乐天玛特。'),
+            ], '三选一 · A/B 回酒店顺路，C 在诊所附近'),
+            SMALL('元旦当天营业时间可能有调整，出发前用 Naver Map 确认。'),
           ],
         },
         {
@@ -762,8 +707,7 @@ const TRIP = {
           title: '回酒店 · 休息',
           kr: '호텔 복귀 · 휴식',
           body: [
-            P('', '从市厅/钟阁回酒店都只要 5–10 分钟车程（或 1–2 站地铁）。早点休息，为明天的明洞逛吃养足精神。'),
-            P('今晚别忘：', '把明天要用的护照、T-money 卡、充电宝放进随身包；术后 24 小时内不饮酒、不汗蒸。'),
+            P('', '从市厅/钟阁回酒店约 5–10 分钟（或 1–2 站地铁）。早点休息；术后 24 小时内不饮酒、不汗蒸。'),
           ],
         },
       ],
@@ -773,16 +717,15 @@ const TRIP = {
     {
       id: 'day2', no: '02', date: '01.02 · 周六', accent: '#9c4a55',
       title: '明洞 · 南大门 逛吃购物日',
-      sub: '明洞圣堂、Olive Young、乐天/新世界百货与免税店；午餐和晚餐各有 A/B 两家；晚上可选南山塔，或改走「备选行程 · 圣水洞」。',
+      sub: '明洞圣堂 → Olive Young → 乐天/新世界 → 南大门；午晚餐各二选一；晚上南山塔（或备选圣水洞）',
       items: [
         {
           time: '09:30',
           title: '出发 → 明洞',
           kr: '서울역 → 명동역',
           body: [
-            TRA('地铁 4 号线：서울역(首尔站) → 명동역(明洞站)，2 站（经 회현역 会贤站），约 6 分钟，₩1,550/人；8 号出口出。',
-                '步行备选：酒店 → 南大门市场 → 明洞，约 15–18 分钟。'),
-            P('', '明洞站 8 号出口正对明洞饺子新店与明洞主街南口；6 号出口方向通往明洞圣堂。'),
+            TRA('地铁 4 号线：서울역(首尔站) → 명동역(明洞站)，2 站约 6 分钟，₩1,550/人，8 号出口。',
+                '步行：酒店 → 南大门 → 明洞，约 15–18 分钟。'),
           ],
         },
         {
@@ -790,7 +733,7 @@ const TRIP = {
           title: '明洞圣堂',
           kr: '명동성당',
           body: [
-            P('', '1888 年建成的哥特式红砖教堂，是明洞的地标。开放时段可入内参观（弥撒时间除外，请保持安静）。'),
+            P('', '1888 年建成的哥特式红砖教堂，明洞地标；开放时段可入内（弥撒除外）。'),
             ADDR('명동성당', '서울 중구 명동길 74', {station: '명동역 8 号出口 步行约 5 分钟'}),
           ],
           photo: 'cathedral',
@@ -801,10 +744,10 @@ const TRIP = {
           title: '明洞主街 + Olive Young 明洞城',
           kr: '명동 거리 · 올리브영 명동타운',
           body: [
-            P('', '从明洞圣堂步行约 3–5 分钟到明洞主街（명동 거리）：Olive Young、3CE、Muzigae Mansion、emis 等美妆潮牌与运动品牌都集中在这里；Olive Young 明洞城（명동타운）是明洞最大的两层门店，货最全。'),
+            P('', '明洞主街（명동 거리）集中 Olive Young、3CE、Muzigae Mansion、emis 等美妆潮牌；Olive Young 明洞城（명동타운）是明洞最大的两层店。'),
             ADDR('올리브영 명동타운', '서울 중구 명동길 53', {
               refund: 'both',
-              refundNote: '1F / 2F 结账台可直接办即时退税（即时扣除，需护照原件，单笔满 ₩15,000）；2F 另设 GTF 退税服务台。',
+              refundNote: '1F / 2F 结账台可即时退税（需护照原件，单笔满 ₩15,000）；2F 设 GTF 服务台。',
               station: '명동역 8 号出口 / 을지로입구역 5 号出口 · 10:00–22:30',
             }),
           ],
@@ -816,15 +759,15 @@ const TRIP = {
           title: '乐天百货本店 · 乐天免税店',
           kr: '롯데백화점 본점 · 롯데면세점 명동본점',
           body: [
-            P('', '从 Olive Young 明洞城沿主街往北步行约 6–8 分钟。乐天百货本店与乐天免税店同在一栋楼（1–8 层百货，9–12 层免税店）：百货适合买服饰、童装与韩国品牌；免税店适合买美妆、奢侈品，离境时在仁川 T2 提货。'),
+            P('', '1–8 层百货，9–12 层免税店；免税品离境时在仁川 T2 提货。'),
             ADDR('롯데백화점 본점', '서울 중구 남대문로 81', {
               refund: 'both',
-              refundNote: '1F 退税柜台（10:30–20:00，Gucci 旁）；B1 / 1F / 9F 设自助退税机；可同时领取外国人 5% 游客会员。',
+              refundNote: '1F 退税柜台（10:30–20:00，Gucci 旁）；B1 / 1F / 9F 自助退税机。',
               station: '을지로입구역(乙支路入口站) 7 号出口 直达',
             }),
             ADDR('롯데면세점 명동본점', '서울 중구 남대문로 81', {
               refund: 'dutyfree',
-              refundNote: '免税店：结账出示护照与离境航班信息，离境时在仁川 T2 免税品提货处领取；无需再办退税。',
+              refundNote: '结账出示护照与离境航班，T2 离境提货；无需退税。',
               station: '을지로입구역 7 号出口 · 9–12 层',
             }),
           ],
@@ -834,19 +777,19 @@ const TRIP = {
           title: '午餐 · 二选一（明洞饺子 / 河东馆）',
           kr: '점심 · 명동교자 / 하동관',
           body: [
-            P('', '从乐天百货步行约 10 分钟回到明洞站 8 号出口一带；两家相距步行 3–4 分钟，看哪家排队短就进哪家。'),
+            P('', '两家都在明洞站 8 号出口一带，相距 3–4 分钟，看哪家排队短。'),
             MEAL([
               {
                 name: '明洞饺子',
                 kr: '명동교자 본점',
                 note: '翻台快 · 米其林必比登',
                 img: 'kyoja', imgCap: '刀削面（칼국수，示意）',
-                desc: ['1966 年开业的米其林必比登老店，菜单只有 4 样：刀削面、蒸饺、拌面、豆浆面（4–10 月）。先在前台点单付款再入座，翻台很快；不能吃辣就避开拌面。'],
+                desc: ['1966 年开业的米其林必比登老店，只有 4 样菜单：刀削面、蒸饺、拌面、豆浆面（4–10 月）；先点单付款再入座。'],
                 addr: ADDR('명동교자 본점', '서울 중구 퇴계로 129', {station: '명동역 8 号出口 正前方（2026 年 5 月迁至现址，10:30–21:00）'}),
                 food: {
                   score: [['Google', '4.2 · 1.4 万+ 评价'], ['携程', '4.7'], ['Naver', '访客评论 6 万+']],
                   price: '刀削面 ₩12,000 · 蒸饺 ₩13,000 · 拌面 ₩12,000',
-                  book: '不接受预约，现场排队（约 15–20 分钟）；无号码牌',
+                  book: '不接受预约，现场排队约 15–20 分钟。',
                   xhs: [
                     {t: '米其林刀削面真的好吃吗', u: 'https://www.xiaohongshu.com/discovery/item/6828897a00000000210050cb'},
                     {t: '本地人私藏店', u: 'https://www.xiaohongshu.com/discovery/item/68dbcf0800000000030395c4'},
@@ -858,12 +801,12 @@ const TRIP = {
                 kr: '하동관 명동본점',
                 note: '16:00 关门 · 卖完即止',
                 img: 'm_gomtang', imgCap: '牛骨汤（곰탕，示意）',
-                desc: ['1939 年开业的牛骨汤老店，乳白汤头配薄切牛肉，口味清淡不辣；菜单只有牛骨汤、白切肉等几样。下午汤卖完会提前关门，适合安排在 12 点多的午餐。'],
-                addr: ADDR('하동관 명동본점', '서울 중구 명동9길 12', {station: '을지로입구역(乙支路入口站) 5 号出口 步行约 3 分钟 / 명동역 8 号出口 步行约 4 分钟 · 07:00–16:00'}),
+                desc: ['1939 年开业的牛骨汤老店，汤头乳白、清淡不辣；汤卖完会提前关门。'],
+                addr: ADDR('하동관 명동본점', '서울 중구 명동9길 12', {station: '을지로입구역 5 号出口 步行约 3 分钟 / 명동역 8 号出口 步行约 4 分钟'}),
                 food: {
                   score: [['Google', '3.6 · 2,165 评价'], ['携程', '4.4'], ['Naver', '访客评论 6,700+']],
                   price: '곰탕 ₩18,000 起 · 수육(小) ₩40,000',
-                  book: '不接受预约，现场排队；周一至周六 07:00–16:00（周日休），汤卖完提前打烊',
+                  book: '不接受预约；周一至周六 07:00–16:00（周日休），卖完即止。',
                   xhs: [
                     {t: '首尔五家本地小店（含河东馆）', u: 'https://www.xiaohongshu.com/discovery/item/68d90a47000000000e03236a'},
                     {t: '首尔米其林推荐餐厅名单', u: 'https://www.xiaohongshu.com/discovery/item/62bce103000000002103b17d'},
@@ -880,10 +823,10 @@ const TRIP = {
           title: '新世界百货本店',
           kr: '신세계백화점 본점',
           body: [
-            P('', '从明洞饺子步行约 8 分钟（或 명동역 → 회현역 1 站）。1930 年开业的韩国老牌百货，新馆 13 层是外国人服务中心；地下美食层适合买伴手礼。逛完向南步行约 5 分钟到南大门市场。'),
+            P('', '1930 年开业的韩国老牌百货，新馆 13 层有外国人服务中心和退税机；向南步行 5 分钟到南大门。'),
             ADDR('신세계백화점 본점', '서울 중구 소공로 63', {
               refund: 'both',
-              refundNote: '新馆 13 层外国人服务中心：退税柜台 + 自助退税机（10:30–20:00），可领外国人 5% 优惠券与咖啡券。',
+              refundNote: '新馆 13 层外国人服务中心：退税柜台 + 自助退税机（10:30–20:00），可领 5% 优惠券。',
               station: '회현역(会贤站) 5 号出口 步行约 3 分钟',
             }),
           ],
@@ -895,25 +838,25 @@ const TRIP = {
           title: '南大门市场',
           kr: '남대문시장',
           body: [
-            P('', '从新世界百货向南步行约 5 分钟。首尔最有生活感的传统市场之一：人参、海苔、干果、厨房用品、童装和饰品都有；记得货比三家，部分摊位只收现金。'),
+            P('', '从新世界百货向南步行 5 分钟。人参、海苔、干果、童装、饰品都有；记得比价，部分摊位只收现金。'),
             ADDR('남대문시장', '서울 중구 남대문시장4길 21', {
               refund: 'some',
-              refundNote: '传统市场没有统一退税机；仅挂有「Tax Refund / 택스리펀드」标志的个别店铺可办（需护照原件，单笔满 ₩15,000）。',
+              refundNote: '无统一退税机；挂「Tax Refund」标志的店铺可退（满 ₩15,000，需护照原件）。',
               station: '회현역 5 号出口 步行约 3 分钟 · 周日多数店铺休息',
             }),
-            P('市场小吃 · 二选一（边逛边吃，别吃太饱）：', '南大门最有名的是刀削面、王饺子、辣炖带鱼；下面两家都在 5 号出口旁，不绕路，适合垫垫肚子。'),
+            P('市场小吃 · 二选一：', '南大门三大小吃：刀削面、王饺子、辣炖带鱼；下面两家都在 5 号出口旁。'),
             MEAL([
               {
                 name: '佳梅谷 手王饺子',
                 kr: '가메골손왕만두',
                 note: '1978 年老店 · 5 号出口旁',
                 img: 'm_mandu', imgCap: '王饺子（왕만두，示意）',
-                desc: ['1978 年开业的王饺子老店：皮厚馅足，有葱肉、泡菜（微辣）和红豆三种；堂食 4 个 ₩5,500，打包 5 个 ₩6,000。店里的手刀削面（₩7,000）和年糕饺子汤（₩8,000）也不错。', '堂食比打包排队短；1 人需点 1 份；周日休息。'],
+                desc: ['1978 年开业的王饺子老店，皮厚馅足（葱肉 / 泡菜 / 红豆）；堂食 4 个 ₩5,500，打包 5 个 ₩6,000。堂食排队比打包短，1 人需点 1 份。'],
                 addr: ADDR('가메골손왕만두', '서울 중구 남대문시장4길 42', {station: '회현역(会贤站) 5 号出口 步行约 1–2 分钟 · ☎ 02-755-2569'}),
                 food: {
                   score: [['小红书', '南大门王饺子热推'], ['本地', '近 50 年老店']],
-                  price: '왕만두 5 个 ₩6,000（打包）· 堂食 4 个 ₩5,500 · 손칼국수 ₩7,000 · 떡만둣국 ₩8,000',
-                  book: '不接受预约，现场排队（打包可能等 20–60 分钟，堂食较快）；周一至周六 08:20–19:30，周日休',
+                  price: '왕만두 5 个 ₩6,000（打包）· 堂食 4 个 ₩5,500 · 손칼국수 ₩7,000',
+                  book: '不接受预约；打包可能等 20–60 分钟；周一至周六 08:20–19:30，周日休',
                   xhs: [
                     {t: '去了趟首尔南大门市场', u: 'https://www.xiaohongshu.com/discovery/item/661e5954000000001c00b695'},
                     {t: '首尔南大门逛吃全攻略', u: 'https://www.xiaohongshu.com/discovery/item/67a0ed450000000029029b20'},
@@ -921,24 +864,24 @@ const TRIP = {
                 },
               },
               {
-                name: '南大门刀削面胡同（韩顺子奶奶手刀削面 等）',
+                name: '南大门刀削面胡同',
                 kr: '남대문 칼국수 골목',
                 note: '平价 · 5 号门进去左转',
                 img: 'm_kalguksu2', imgCap: '手刀削面（손칼국수，示意）',
-                desc: ['5 号出口旁的 5 号门进去左转就是刀削面胡同：十几家小馆挤在一起，一碗手刀削面 ₩5,000–9,000，常配冷面/荞麦面或大麦饭，泡菜自助；韩顺子奶奶手刀削面（한순자할머니손칼국수）被最多人提到。', '胡同窄、有人招揽，翻台快；多数店现金或刷卡均可，周日不少店休息。'],
-                addr: ADDR('남대문 칼국수 골목', '서울 중구 남대문시장4길 42-1 일대', {station: '회현역 5 号出口 步行约 1–2 分钟 · 各店约 06:00–21:00'}),
+                desc: ['十几家小馆挤在一条胡同里，手刀削面 ₩5,000–9,000，常配冷面或大麦饭、泡菜自助；韩顺子奶奶手刀削面（한순자할머니손칼국수）最多人提。'],
+                addr: ADDR('남대문 칼국수 골목', '서울 중구 남대문시장4길 42-1 일대', {station: '회현역 5 号出口 步行约 1–2 分钟'}),
                 food: {
                   score: [['小红书', '南大门便宜饭热推'], ['本地', '市场三大小吃之一']],
-                  price: '손칼국수 ₩5,000–9,000 · 面 + 冷面/荞麦面/大麦饭套餐 ₩9,000–12,000',
-                  book: '不接受预约，现场找位；各店营业时间不同（多约 06:00–21:00），周日部分休息',
+                  price: '손칼국수 ₩5,000–9,000 · 套餐 ₩9,000–12,000',
+                  book: '不接受预约，现场找位；各店约 06:00–21:00，周日部分休息',
                   xhs: [
                     {t: '南大门市场便宜饭', u: 'https://www.xiaohongshu.com/discovery/item/68e78909000000000700ef12'},
                     {t: '南大门市场逛吃分享', u: 'https://www.xiaohongshu.com/discovery/item/661e5954000000001c00b695'},
                   ],
                 },
               },
-            ], '二选一 · 都是顺路小吃，逛市场时垫垫肚子'),
-            SMALL('其他顺路小吃：蔬菜糖饼（야채호떡，会贤站 5 号出口前 / 2 号门附近，₩1,500–2,000）；辣炖带鱼胡同（남대문시장길 16-17，偏辣，晚餐已另排就不建议再吃）。1/2 是周六，市场与大部分小吃店正常营业。'),
+            ], '二选一 · 顺路小吃，垫垫肚子'),
+            SMALL('其他：蔬菜糖饼（야채호떡，₩1,500–2,000）；辣炖带鱼胡同（偏辣）。1/2 周六正常营业。'),
           ],
           photo: 'namdaemun',
           cap: '南大门市场 6 号入口',
@@ -948,12 +891,12 @@ const TRIP = {
           title: '下午茶 · 咖啡韩药房',
           kr: '커피한약방',
           body: [
-            P('', '从南大门市场步行约 12–15 分钟（或打车约 5 分钟）。藏在乙支路小巷里的三层复古咖啡馆，以「韩药房」为主题，招牌是水正果拿铁（수정과인가베）和手冲咖啡。'),
+            P('', '藏在乙支路小巷的三层复古咖啡馆，招牌水正果拿铁（수정과인가베）；从南大门步行 12–15 分钟。'),
             ADDR('커피한약방', '서울 중구 삼일대로12길 16-6', {station: '을지로3가역(乙支路3街站) 1 号出口 步行 2–3 分钟'}),
             FOOD({
               score: [['Naver', '4.42'], ['小红书', '复古咖啡馆热推']],
-              price: '美式 ₩6,000 起 · 拿铁 ₩5,500 · 水正果拿铁 ₩7,000 · 双和汤 ₩9,500',
-              book: '不接受预约，现场找座（2–3 层座位先到先得）',
+              price: '美式 ₩6,000 起 · 拿铁 ₩5,500 · 水正果拿铁 ₩7,000',
+              book: '不接受预约，现场找座。',
               xhs: [
                 {t: '乙支路咖啡韩药房', u: 'https://www.xiaohongshu.com/discovery/item/66b4c807000000001e01903b'},
                 {t: '首尔隐藏复古咖啡厅', u: 'https://www.xiaohongshu.com/discovery/item/6826bc500000000022005477'},
@@ -967,23 +910,20 @@ const TRIP = {
           title: '晚餐 · 二选一（又来屋 / 陈玉华一只鸡）',
           kr: '저녁 · 우래옥 / 진옥화할매원조닭한마리',
           body: [
-            P('', '从咖啡韩药房（을지로3가）出发：A 又来屋步行约 8–10 分钟；B 陈玉华打车约 5–8 分钟。两家 17:00 左右到基本不用久等，吃完打车去南山缆车约 10–15 分钟。'),
+            P('', '从咖啡韩药房出发：A 步行 8–10 分钟；B 打车 5–8 分钟。吃完打车 10–15 分钟到南山缆车。'),
             MEAL([
               {
                 name: '又来屋',
                 kr: '우래옥',
                 note: '平壤冷面 · 不辣',
                 img: 'naengmyeon', imgCap: '平壤冷面（평양냉면，示意）',
-                desc: [
-                  '1946 年开业的平壤冷面老店（米其林指南收录、2026 首尔美食 100 选），牛骨清汤配荞麦面，桌上有醋和芥末自己调；招牌还有首尔式铜盘烤牛肉（불고기）。冷面不辣，适合想吃清爽口味的一顿。',
-                  '17:00 到店可避开晚市高峰；高峰时段只能到店现场取号，可能等 30–60 分钟。',
-                ],
-                tra: ['从 커피한약방 步行约 8–10 分钟；吃完打车到 남산케이블카 约 10–15 分钟（₩8,000–10,000）。'],
+                desc: ['1946 年开业的平壤冷面老店（米其林指南收录），牛骨清汤配荞麦面，冷面不辣；招牌还有铜盘烤牛肉（불고기）。'],
+                tra: ['从咖啡韩药房步行约 8–10 分钟；吃完打车到南山缆车 10–15 分钟。'],
                 addr: ADDR('우래옥', '서울 중구 창경궁로 62-29', {station: '을지로4가역(乙支路4街站, 2/5 号线) 4 号出口 步行约 1 分钟 · ☎ 02-2265-0151'}),
                 food: {
                   score: [['Google', '4.2 · 6,500+ 评价'], ['小红书', '米其林平壤冷面热推']],
-                  price: '평양냉면 ₩18,000 · 불고기(150g) ₩46,000（2 人可点 1 碗冷面 + 1 份烤肉）',
-                  book: '不开放远程排队，只能到店取号（Tableing 现场机）；周二至周日 11:30–21:00（L.O. 20:20），周一休、1 月 1 日休',
+                  price: '평양냉면 ₩18,000 · 불고기(150g) ₩46,000',
+                  book: '仅现场取号；周二至周日 11:30–21:00（L.O. 20:20），周一休；17:00 到可避开高峰',
                   xhs: [
                     {t: '米其林传统平壤冷面·又来屋', u: 'https://www.xiaohongshu.com/discovery/item/60eacd0c0000000021038b75'},
                     {t: '本地人排队名店·又来屋', u: 'https://www.xiaohongshu.com/discovery/item/670bf686000000002401a0c1'},
@@ -995,16 +935,13 @@ const TRIP = {
                 kr: '진옥화할매원조닭한마리',
                 note: '清汤整鸡锅 · 不辣',
                 img: 'm_dakhanmari', imgCap: '一只鸡（닭한마리，示意）',
-                desc: [
-                  '1978 年开业的东大门「一只鸡胡同」元祖店：整只鸡清汤煮，店员帮忙剪开，蘸料自己调（不吃辣就只放酱油+醋）。汤清味鲜，冬天吃很暖。',
-                  '高峰现场取号可能等 25–60 分钟，17:00 左右到店基本不用久等。',
-                ],
-                tra: ['从 커피한약방 打车约 5–8 分钟（₩6,000–8,000）；吃完打车到 남산케이블카 约 15 分钟。'],
-                addr: ADDR('진옥화할매원조닭한마리', '서울 종로구 종로40가길 18', {station: '동대문역(东大门站, 1/4 号线) 9 号出口 步行约 5 分钟 / 종로5가역 5·8 号出口 步行约 10 分钟 · ☎ 02-2275-9666'}),
+                desc: ['1978 年开业的东大门「一只鸡胡同」元祖店：整只鸡清汤煮，蘸料自己调（不辣就只放酱油+醋）。'],
+                tra: ['从咖啡韩药房打车约 5–8 分钟；吃完打车到南山缆车约 15 分钟。'],
+                addr: ADDR('진옥화할매원조닭한마리', '서울 종로구 종로40가길 18', {station: '동대문역(东大门站, 1/4 号线) 9 号出口 步行约 5 分钟 · ☎ 02-2275-9666'}),
                 food: {
                   score: [['Google', '4.0 · 8,500+ 评价'], ['小红书', '东大门必吃一只鸡热推']],
-                  price: '닭한마리 ₩33,000（2–3 人一只）· 加料（年糕/面/土豆）₩2,000–3,000',
-                  book: '不接受预约，现场取号排队；每天 10:30–次日 01:00（L.O. 23:30）',
+                  price: '닭한마리 ₩33,000（2–3 人一只）· 加料 ₩2,000–3,000',
+                  book: '不接受预约，现场取号；每天 10:30–次日 01:00（L.O. 23:30）；17:00 前后到基本不排队',
                   xhs: [
                     {t: '来吃东大门陈玉华一只鸡', u: 'https://www.xiaohongshu.com/discovery/item/6830590d000000002203774f'},
                     {t: '十次以上的店·陈玉华', u: 'https://www.xiaohongshu.com/discovery/item/681d5a1b000000002102dd63'},
@@ -1021,11 +958,11 @@ const TRIP = {
           title: '南山首尔塔 · 夜景（可选）',
           kr: '남산서울타워',
           body: [
-            P('', '从晚餐地点打车约 10–15 分钟到南山缆车乘车场。缆车往返 ₩15,000/人，观景台门票约 ₩21,000–29,000/人（以现场为准）；不想排队的话，在塔下广场看夜景、挂爱情锁再下山也很好。'),
-            TRA('去程：打车到 남산케이블카(南山缆车乘车场) 约 10–15 分钟；或从 명동역 3 号出口 步行约 10–15 分钟（经南山 Oreumi 电梯）。',
-                '回程：打车回酒店约 10 分钟，₩8,000–10,000；或步行到 명동역 乘 4 号线 2 站回 서울역。'),
-            P('排队提示：', '周六 18:00–20:00 是高峰，缆车可能排队 30–50 分钟；如果累了可直接回酒店，或改走下面的「备选行程 · 圣水洞」。'),
-            ADDR('남산케이블카', '서울 중구 소파로 83', {station: '명동역 3 号出口 步行约 10–15 分钟 · 营业 10:00–23:00'}),
+            P('', '缆车往返 ₩15,000/人，观景台约 ₩21,000–29,000/人；不想排队就到塔下广场看夜景、挂爱情锁。'),
+            TRA('去程：打车到 남산케이블카(南山缆车) 约 10–15 分钟；或 명동역 3 号出口 步行 10–15 分钟。',
+                '回程：打车回酒店约 10 分钟（₩8,000–10,000）。'),
+            P('提示：', '周六 18:00–20:00 缆车可能排 30–50 分钟；累了可直接回酒店，或改走下面的圣水洞备选。'),
+            ADDR('남산케이블카', '서울 중구 소파로 83', {station: '명동역 3 号出口 步行约 10–15 分钟 · 10:00–23:00'}),
           ],
           photo: 'namsan',
           cap: '南山首尔塔与汉江暮色',
@@ -1035,33 +972,33 @@ const TRIP = {
         id: 'seongsu', badge: '备选行程 · PLAN B',
         title: '圣水洞半日 · 咖啡与潮牌',
         kr: '성수동 · 연무장길',
-        sub: '如果 Day 2 下午想换个更年轻时髦的街区，把 14:45 之后的「南大门 + 咖啡韩药房 + 晚餐 + 南山塔」整体换成圣水洞（约 4–5 小时）；还可顺路加一站 COEX 星空图书馆。',
+        sub: 'Day 2 下午想换风格：把 14:45 之后整体换成圣水洞（约 4–5 小时，可顺路加 COEX 星空图书馆）。',
         body: [
-          P('', '圣水洞是旧鞋厂和仓库改造的街区，现在是首尔最火的咖啡、买手店和快闪店聚集地。周末 14:00–18:00 部分路段为步行街、人也最多，建议 15:00 前到；多数店铺 11:00 后开门。'),
-          TRA('从酒店出发：서울역(首尔站, 4 号线) → 동대문역사문화공원역(东大门历史文化公园站, 换 2 号线) → 성수역(圣水站) 3 号出口，约 30 分钟，₩1,550/人；打车约 20–30 分钟（₩12,000–16,000）。',
-              '回酒店：성수역(2 号线) → 동대문역사문화공원역(换 4 号线) → 서울역，约 25–30 分钟；或打车约 20–30 分钟。'),
-          P('推荐动线（不走回头路）：', '성수역 3 号出口 → 연무장길（练武场街）→ 디올 성수（Dior 圣水）→ 탬버린즈 성수（Tamburins）→ LCDC 서울 → 카페 어니언 성수（Onion 圣水）→（可选）서울숲 首尔林散步。'),
-          ADDR('디올 성수 (Dior Seongsu)', '서울 성동구 연무장5길 7', {refund: 'some', refundNote: '品牌旗舰店：单笔满 ₩15,000、出示护照原件可办退税（以店内 Tax Refund 标志为准）；街区无统一退税机。', station: '성수역 3 号出口 步行约 7 分钟 · 11:00–20:00（部分时段需现场取号或 App 预约）'}),
-          ADDR('탬버린즈 성수 (Tamburins)', '서울 성동구 연무장5길 8', {refund: 'some', refundNote: '香水/护手霜旗舰店，多数商品可退税（需护照原件，单笔满 ₩15,000）；JENNIE 海报墙在店外，拍照免费。', station: '디올 성수 对面 · 11:00–21:00'}),
-          ADDR('LCDC 서울', '서울 성동구 연무장17길 10', {refund: 'some', refundNote: '选物店 + 咖啡 + 展览复合空间，店铺是否可退以店内标志为准。', station: '연무장길 步行约 5 分钟 · 11:00–20:00（各层时间略有不同）'}),
-          ADDR('어니언 성수 (Cafe Onion)', '서울 성동구 아차산로9길 8', {refund: 'none', refundNote: '咖啡店无退税。', station: '성수역 2 号出口 步行约 5 分钟 · 周末 10:00–22:00；招牌奶油芝士蒜香面包'}),
-          P('顺路加一站（可选）· COEX 星空图书馆：', '既然到了圣水洞，可以顺路去同为 2 号线的三成站：从 성수역 乘 2 号线 8 站（约 16 分钟）到 삼성역，5·6 号出口地下通道直达 COEX；星空图书馆（별마당 도서관）免费，挑高书架很出片，旁边就是 COEX Mall，逛 1–1.5 小时刚好。加了这一站，圣水洞逛街压缩到 2 小时左右，晚餐可回圣水或直接在 COEX 解决。'),
-          ADDR('별마당 도서관 (COEX 星空图书馆)', '서울 강남구 영동대로 513, 코엑스', {refund: 'none', refundNote: '图书馆免费、无退税；COEX Mall 内部分店铺可退税（以店内标志为准）。', station: '삼성역(三成站, 2 号线) 5·6 号出口 地下通道直达 · 10:00–22:00'}),
-          TRA('圣水洞 → COEX：성수역(2 号线) → 삼성역(三成站)，8 站约 16 分钟，₩1,550/人；打车约 15–20 分钟（₩10,000–13,000）。',
-              'COEX → 酒店：삼성역(2 号线) → 사당역(舍堂站，换 4 号线) → 서울역(首尔站)，约 35 分钟；打车约 25–30 分钟（₩14,000–18,000）。'),
+          P('', '旧鞋厂仓库改造的街区，首尔最火的咖啡、买手店和快闪店聚集地；周末 14:00–18:00 人多，建议 15:00 前到。'),
+          TRA('去：서울역(首尔站, 4 号线) → 동대문역사문화공원역(换 2 号线) → 성수역(圣水站) 3 号出口，约 30 分钟，₩1,550/人；打车约 20–30 分钟。',
+              '回：성수역(2 号线) → 동대문역사문화공원역(换 4 号线) → 서울역，约 25–30 分钟。'),
+          P('推荐动线：', '성수역 3 号出口 → 연무장길（练武场街）→ 디올 성수 → 탬버린즈 성수 → LCDC 서울 → 어니언 성수 →（可选）서울숲。'),
+          ADDR('디올 성수 (Dior Seongsu)', '서울 성동구 연무장5길 7', {refund: 'some', refundNote: '满 ₩15,000、出示护照原件可退税（以店内标志为准）；街区无统一退税机。', station: '성수역 3 号出口 步行约 7 分钟 · 11:00–20:00（部分时段需取号或 App 预约）'}),
+          ADDR('탬버린즈 성수 (Tamburins)', '서울 성동구 연무장5길 8', {refund: 'some', refundNote: '多数商品可退（需护照、满 ₩15,000）；JENNIE 海报墙在店外。', station: '디올 성수 对面 · 11:00–21:00'}),
+          ADDR('LCDC 서울', '서울 성동구 연무장17길 10', {refund: 'some', refundNote: '是否可退以店内标志为准。', station: '연무장길 步行约 5 分钟 · 11:00–20:00'}),
+          ADDR('어니언 성수 (Cafe Onion)', '서울 성동구 아차산로9길 8', {refund: 'none', refundNote: '咖啡店无退税。', station: '성수역 2 号出口 步行约 5 分钟 · 周末 10:00–22:00'}),
+          P('顺路加一站（可选）· COEX 星空图书馆：', '从 성수역 乘 2 号线 8 站（约 16 分钟）到 삼성역，5·6 号出口地下通道直达；별마당 도서관 免费，逛 1–1.5 小时。'),
+          ADDR('별마당 도서관 (COEX 星空图书馆)', '서울 강남구 영동대로 513, 코엑스', {refund: 'none', refundNote: '图书馆免费；COEX Mall 内部分店铺可退税。', station: '삼성역(三成站, 2 号线) 5·6 号出口 地下通道直达 · 10:00–22:00'}),
+          TRA('성수역 → 삼성역：2 号线 8 站约 16 分钟；打车 15–20 分钟。',
+              'COEX → 酒店：삼성역(2 号线) → 사당역(换 4 号线) → 서울역，约 35 分钟；打车 25–30 分钟。'),
           P('晚餐 · 二选一（都在圣水站步行圈）：', ''),
           MEAL([
             {
               name: '꿉당 圣水店（黑猪肉烤肉）',
               kr: '꿉당 성수점',
               note: '米其林推荐 · 建议预约',
-                img: 'm_kbbq', imgCap: '黑猪肉烤肉（示意）',
-              desc: ['米其林指南推荐的济州黑猪肉专门店，招牌是 15 天熟成的 항정살（猪颈肉），店员帮烤；还有黑松露炸酱面、鸡蛋羹。'],
+              img: 'm_kbbq', imgCap: '黑猪肉烤肉（示意）',
+              desc: ['米其林指南推荐的黑猪肉专门店，招牌 15 天熟成的 항정살（猪颈肉），店员帮烤；还有黑松露炸酱面。'],
               addr: ADDR('꿉당 성수점', '서울 성동구 성수이로20길 10', {station: '성수역 3 号出口 步行约 8 分钟 · 15:00–23:00'}),
               food: {
                 score: [['小红书', '米其林黑猪肉热推'], ['米其林', '指南推荐']],
                 price: '人均约 ₩30,000–40,000',
-                book: '强烈建议提前在 CatchTable / Naver 预约；周末现场基本要等位',
+                book: '建议提前在 CatchTable / Naver 预约；周末现场基本要等位',
                 xhs: [{t: '米其林黑猪肉·꿉당 圣水', u: 'https://www.xiaohongshu.com/discovery/item/68542170000000001d00ddd7'}],
               },
             },
@@ -1069,8 +1006,8 @@ const TRIP = {
               name: '安木猪肉汤饭 圣水店',
               kr: '안목 성수점',
               note: '米其林指南收录 · 不辣',
-                img: 'm_gukbap', imgCap: '猪肉汤饭（돼지국밥，示意）',
-              desc: ['釜山起家的猪肉汤饭，2024–2026 连续三年米其林指南收录；奶白汤底熬 12 小时，肉量足，汤饭本身不辣（泡菜和虾酱自己加）。', '价格更友好，一碗 ₩13,000 起；17:00 左右到可能排 30 分钟，可在 CatchTable 提前登记。'],
+              img: 'm_gukbap', imgCap: '猪肉汤饭（돼지국밥，示意）',
+              desc: ['釜山起家的猪肉汤饭，2024–2026 连续三年米其林指南收录；奶白汤底熬 12 小时，汤饭本身不辣（泡菜和虾酱自己加）。'],
               addr: ADDR('안목 성수점', '서울 성동구 뚝섬로13길 34, 1층', {station: '성수역 3 号出口 步行约 6 分钟 · 10:00–22:00（L.O. 21:00）'}),
               food: {
                 score: [['小红书', '米其林汤饭热推'], ['米其林', '指南收录 2024–2026']],
@@ -1083,7 +1020,7 @@ const TRIP = {
               },
             },
           ]),
-          SMALL('圣水洞多数店铺 11:00 后开门，周日部分买手店休息；选了圣水洞，Day 2 的南大门市场、咖啡韩药房和南山塔就舍弃。只去圣水洞约 4–5 小时；加上 COEX 星空图书馆约 6 小时。'),
+          SMALL('圣水洞店铺多 11:00 后开门；选了这里，Day 2 的南大门、咖啡韩药房和南山塔就舍弃。加 COEX 约 6 小时。'),
         ],
         photo: 'seongsu',
         cap: '圣水洞街头咖啡店（示意）',
@@ -1094,7 +1031,7 @@ const TRIP = {
     {
       id: 'day3', no: '03', date: '01.03 · 周日', accent: '#3d6b57',
       title: '钟路 · 景福宫 韩服与美食日',
-      sub: '08:35 出发，09:05 到韩服店换装，10:00 看守门将交接、逛景福宫；下午北村、三清洞、仁寺洞，傍晚广藏市场与清溪川；午餐三选一、晚餐二选一。',
+      sub: '08:35 出发 · 韩服逛景福宫 → 北村 → 三清洞 → 仁寺洞 → 广藏市场 → 清溪川',
       items: [
         {
           time: '08:35',
@@ -1102,8 +1039,8 @@ const TRIP = {
           kr: '서울역 → 경복궁역',
           body: [
             TRA('地铁：서울역(首尔站, 1 号线) → 종로3가역(钟路3街站, 换 3 号线) → 경복궁역(景福宫站) 4 号出口，约 20–25 分钟，₩1,550/人。',
-                '打车备选：酒店 → 경복궁역 4 号出口（한복남），约 15 分钟，₩9,000–12,000。'),
-            P('', '今天步行较多（宫殿 + 北村坡路 + 市场），穿舒适的鞋；08:55 前到韩服店，才能赶上 10:00 的守门将交接仪式。'),
+                '打车：酒店 → 경복궁역 4 号出口，约 15 分钟，₩9,000–12,000。'),
+            P('', '今天步行多，穿舒适的鞋；08:55 前到韩服店才能赶上 10:00 交接仪式。'),
           ],
         },
         {
@@ -1111,8 +1048,8 @@ const TRIP = {
           title: '韩服租赁 · 韩服男 景福宫店',
           kr: '한복남 경복궁점',
           body: [
-            P('', '景福宫站 4 号出口步行 1 分钟，韩服 500 多套。传统韩服 2.5 小时约 ₩10,500–12,000、4 小时约 ₩14,000–16,000（不同平台略有差异）；换装约 25–30 分钟，09:40 前换好，步行 6–8 分钟到光化门看 10:00 交接仪式。'),
-            P('提示：', '冬季选加绒内搭；裙摆较长，上下台阶注意。当日 09:00 开始营业，旺季建议提前在平台预约；超时传统韩服每 10 分钟加 ₩1,000。'),
+            P('', '景福宫站 4 号出口步行 1 分钟，韩服 500 多套；传统韩服 2.5 小时约 ₩10,500–12,000、4 小时 ₩14,000–16,000。换装约 25–30 分钟，09:40 前换好，步行 6–8 分钟到光化门。'),
+            P('提示：', '冬季选加绒内搭；超时传统韩服每 10 分钟加 ₩1,000。'),
             ADDR('한복남 경복궁점', '서울 종로구 사직로 133-5', {station: '경복궁역 4 号出口 步行 1 分钟 · 09:00–19:00'}),
           ],
           photo: 'hanbok',
@@ -1123,7 +1060,7 @@ const TRIP = {
           title: '光化门 · 守门将交接仪式',
           kr: '광화문 · 수문장 교대식',
           body: [
-            P('', '10:00 在光化门（광화문）前举行，约 20 分钟；09:50 前到宫门前占位，穿韩服拍照很出片。仪式结束后直接从光化门进宫，不用走回头路。'),
+            P('', '10:00 在光化门前举行，约 20 分钟；09:50 前到宫门前占位，结束后直接从光化门进宫。'),
             ADDR('광화문', '서울 종로구 세종대로 172', {station: '경복궁역 5 号出口 步行约 5 分钟 · 10:00 / 14:00 各一场（周二、雨天取消）'}),
           ],
         },
@@ -1132,8 +1069,8 @@ const TRIP = {
           title: '景福宫',
           kr: '경복궁',
           body: [
-            P('', '朝鲜王朝的正宫。冬季 09:00–17:00（16:00 停止入场），周二闭馆；门票 ₩3,000/人，穿成套韩服免费（2027 年起有调价讨论，以现场为准）。'),
-            P('路线：', '光化门 → 兴礼门 → 勤政殿 → 庆会楼 → 香远亭，12:00 前从西侧出口（国立民俗博物馆旁，去土俗村）或东侧门（去三清洞）出来，按午餐选择走。'),
+            P('', '冬季 09:00–17:00（16:00 停止入场），周二闭馆；门票 ₩3,000，穿成套韩服免费（2027 年有调价讨论，以现场为准）。'),
+            P('路线：', '光化门 → 兴礼门 → 勤政殿 → 庆会楼 → 香远亭；12:00 前从西侧出口（去土俗村/옹시미）或东侧门（去三清洞）出宫。'),
             ADDR('경복궁', '서울 종로구 사직로 161', {station: '경복궁역 5 号出口 步行约 5 分钟'}),
           ],
           photo: 'gyeongbok',
@@ -1144,20 +1081,20 @@ const TRIP = {
           title: '午餐 · 三选一（土俗村 / 三清洞面片汤 / 옹시미）',
           kr: '점심 · 토속촌삼계탕 / 삼청동수제비 / 옹시미',
           body: [
-            P('', 'A、C 都在景福宫西侧（A 从 경복궁역 2 号出口，C 从 1 号出口），B 在景福宫东侧（往北村方向）；选了哪家，下午就从哪边出宫，动线刚好接上。'),
+            P('', 'A、C 在景福宫西侧（A 走 경복궁역 2 号出口，C 走 1 号出口），B 在东侧（往北村）；从哪边出宫就选哪家。'),
             MEAL([
               {
                 name: '土俗村参鸡汤',
                 kr: '토속촌삼계탕',
                 note: '西侧 · 排队 20–30 分钟',
                 img: 'samgyetang', imgCap: '参鸡汤（삼계탕，示意）',
-                desc: ['1983 年开业的韩屋参鸡汤老店，汤头浓郁，附赠人参酒；一人一盅，冬天喝完整个人都暖了。从景福宫西侧出口步行约 7–8 分钟。'],
-                tra: ['从景福宫西侧出口（国立民俗博物馆旁）步行约 7–8 分钟；吃完打车 5–8 分钟到 북촌한옥마을（₩5,000–6,000）。'],
+                desc: ['1983 年开业的韩屋参鸡汤老店，一人一盅，附赠人参酒。'],
+                tra: ['宫西侧出口步行 7–8 分钟；吃完打车 5–8 分钟到北村（₩5,000–6,000）。'],
                 addr: ADDR('토속촌삼계탕', '서울 종로구 자하문로5길 5', {station: '경복궁역 2 号出口 步行约 3 分钟 · 10:00–22:00'}),
                 food: {
                   score: [['Google', '4.4 左右'], ['小红书', '景福宫必吃热推'], ['Naver', '访客评论 2 万+']],
-                  price: '삼계탕 ₩20,000 · 옻닭(乌骨鸡) ₩25,000 · 海鲜葱饼 ₩17,000–18,000',
-                  book: '不接受预约，现场排队；一人一份点餐，可刷卡/支付宝',
+                  price: '삼계탕 ₩20,000 · 옻닭(乌骨鸡) ₩25,000',
+                  book: '不接受预约，现场排队；一人一份点餐',
                   xhs: [
                     {t: '开了 43 年的土俗村参鸡汤', u: 'https://www.xiaohongshu.com/discovery/item/6a5dcc9b00000000130276d8'},
                     {t: '真实测评（附菜单）', u: 'https://www.xiaohongshu.com/discovery/item/67b72a3400000000280365e2'},
@@ -1169,13 +1106,13 @@ const TRIP = {
                 kr: '삼청동수제비',
                 note: '东侧 · 离北村最近',
                 img: 'm_sujebi', imgCap: '面片汤（수제비，示意）',
-                desc: ['1982 年开业的米其林指南老店，蛤蜊清汤手撕面片，配土豆煎饼；不辣、清淡暖胃。就在景福宫东侧往北村的路上，吃完步行 10–12 分钟就能到北村。', '店内不建议拍环境（自己的食物可以拍）；高峰排队约 10–20 分钟。'],
-                tra: ['从景福宫东侧出口步行约 8 分钟；吃完沿 삼청로 往南步行 10–12 分钟到 북촌한옥마을。'],
-                addr: ADDR('삼청동수제비', '서울 종로구 삼청로 101-1', {station: '안국역(安国站) 1 号出口 步行约 15 分钟 / 景福宫东侧步行约 8 分钟 · ☎ 02-735-2965'}),
+                desc: ['1982 年开业的米其林指南老店，蛤蜊清汤手撕面片，配土豆煎饼；不辣、清淡。'],
+                tra: ['宫东侧出口步行约 8 分钟；吃完步行 10–12 分钟到北村。'],
+                addr: ADDR('삼청동수제비', '서울 종로구 삼청로 101-1', {station: '안국역 1 号出口 步行约 15 分钟 · ☎ 02-735-2965'}),
                 food: {
                   score: [['Google', '4.0 · 4,200+ 评价'], ['小红书', '米其林手工面片热推']],
-                  price: '수제비 ₩10,000 · 감자전 ₩12,000 · 파전/녹두전 ₩17,000',
-                  book: '以现场排队为主（可电话 02-735-2965 确认）；每天 11:00–20:00，19:30 左右可能停止点单',
+                  price: '수제비 ₩10,000 · 감자전 ₩12,000',
+                  book: '现场排队为主（可电话确认）；每天 11:00–20:00，19:30 左右停止点单',
                   xhs: [
                     {t: '首尔宝藏美食店（含三清洞面片）', u: 'https://www.xiaohongshu.com/discovery/item/647816b4000000000800efd4'},
                     {t: '首尔米其林推荐餐厅名单', u: 'https://www.xiaohongshu.com/discovery/item/62bce103000000002103b17d'},
@@ -1187,20 +1124,17 @@ const TRIP = {
                 kr: '옹시미 경복궁점',
                 note: '西侧 · 清淡不辣 · 人均 ₩10,000 出头',
                 img: 'm_ongsimi', imgCap: '土豆团子汤（옹심이，示意）',
-                desc: [
-                  '弘大延南洞 옹시미 的直营店，主打江原道风味：土豆现磨的 옹심이（土豆团子汤）和荞麦煎饼、紫苏油荞麦冷面；汤头清淡不辣，点餐附送大麦饭，冬天喝很暖。',
-                  '就在景福宫站 1 号出口步行 2–3 分钟，和土俗村同一片区（西侧）；排队通常比土俗村短，适合想吃得轻一点、预算友好的一顿。',
-                ],
-                tra: ['从景福宫西侧出口（国立民俗博物馆旁）步行约 7–8 分钟；吃完打车 5–8 分钟到 북촌한옥마을（₩5,000–6,000）。'],
+                desc: ['弘大延南洞 옹시미 直营店，主打江原道风味：土豆现磨的 옹심이（土豆团子汤）和荞麦煎饼；汤头清淡不辣，附送大麦饭。'],
+                tra: ['宫西侧出口步行 7–8 分钟；吃完打车 5–8 分钟到北村。'],
                 addr: ADDR('옹시미 경복궁점', '서울 종로구 사직로 105, 1층', {station: '경복궁역(景福宫站, 3 号线) 1 号出口 步行约 2–3 分钟 · ☎ 0507-1318-1444'}),
                 food: {
                   score: [['Naver', '4.86 · 评论 2,000+'], ['Kakao', '4.3'], ['小红书', '景福宫荞麦料理热推']],
-                  price: '옹심이만 ₩11,000 · 옹심이칼국수 ₩10,000 · 들기름막국수 ₩11,000 · 메밀전병 ₩10,000 · 감자채전 ₩15,000',
-                  book: '可 Naver 예약 / 电话 0507-1318-1444；每天 11:00–21:00（15:30–17:00 休息，L.O. 20:30）；部分平台显示周日/周一休，且元旦与临时休息较多，出发前看 Naver 公告',
+                  price: '옹심이만 ₩11,000 · 옹심이칼국수 ₩10,000 · 메밀전병 ₩10,000',
+                  book: '可 Naver 예약 或电话 0507-1318-1444；每天 11:00–21:00（15:30–17:00 休息）；周日/节假日营业不定，出发前看 Naver 公告',
                   xhs: [{t: '秋天来首尔，慢慢享受（옹시미）', u: 'https://www.xiaohongshu.com/discovery/item/68f87d75000000000400290c'}],
                 },
               },
-            ], '三选一 · A/B 是原来的两家，C 为新增推荐（西侧 · 清淡不辣 · 人均 ₩10,000 出头）'),
+            ], '三选一 · A/B 原选项，C 为新增推荐'),
           ],
           photo: 'samgyetang',
           cap: '参鸡汤（示意）',
@@ -1210,8 +1144,8 @@ const TRIP = {
           title: '北村韩屋村',
           kr: '북촌한옥마을',
           body: [
-            P('', 'A 方案（土俗村）打车约 5–8 分钟；B 方案（三清洞面片汤）步行约 10–12 分钟。保存完好的传统韩屋居住区，免费参观；这里是居民区，请保持安静、不要大声喧哗（17:00 后限制游客通行）。'),
-            ADDR('북촌한옥마을', '서울 종로구 계동길 37', {station: '안국역(安国站) 2 号出口 步行约 10 分钟'}),
+            P('', 'A 方案打车 5–8 分钟；B 方案步行 10–12 分钟。居民区，请保持安静（17:00 后限制游客通行）。'),
+            ADDR('북촌한옥마을', '서울 종로구 계동길 37', {station: '안국역 2 号出口 步行约 10 分钟'}),
           ],
           photo: 'bukchon',
           cap: '北村韩屋村',
@@ -1221,12 +1155,12 @@ const TRIP = {
           title: '三清洞散步 · Onion 安国店',
           kr: '삼청동 · 어니언 안국',
           body: [
-            P('', '从北村沿 계동길 下坡步行约 4–5 分钟即到 Onion 安国店——韩屋改造的咖啡馆，盐面包和潘多洛（판도르）是招牌。周末 12–16 点常排 30–60 分钟，可先取号再逛三清洞。'),
+            P('', '从北村沿 계동길 下坡 4–5 分钟；韩屋咖啡馆，招牌盐面包和潘多洛（판도르）；周末 12–16 点常排 30–60 分钟。'),
             ADDR('어니언 안국', '서울 종로구 계동길 5', {station: '안국역 3 号出口 步行 2–3 分钟 · 周末 09:00–22:00'}),
             FOOD({
               score: [['小红书', '韩屋咖啡热推'], ['Naver', '人气 4.4+']],
               price: '美式 ₩5,500 · 拿铁 ₩6,000 · 盐面包 ₩3,000–5,500 · 潘多洛 ₩6,000',
-              book: '不接受预约，现场排队（周末 12–16 点约 30–60 分钟；分堂食与外带两队）',
+              book: '不接受预约，现场排队（分堂食与外带两队）',
               xhs: [
                 {t: 'Onion 咖啡｜北村附近', u: 'https://www.xiaohongshu.com/discovery/item/6846b3be000000002202bbf8'},
               ],
@@ -1238,10 +1172,10 @@ const TRIP = {
           title: '仁寺洞 · Ssamziegil 文创商场',
           kr: '인사동 · 쌈지길',
           body: [
-            P('', '从 Onion 步行约 7–8 分钟。传统工艺品、文具、香氛与伴手礼集中地，庭院式商场逛起来不累。仁寺洞约九成店铺参与退税（挂 Tax Refund 标志），Ssamziegil 内店铺是否可退以店面标志为准。'),
+            P('', '从 Onion 步行 7–8 分钟。工艺品、文具、香氛伴手礼集中；仁寺洞多数挂 Tax Refund 标志的店铺可退。'),
             ADDR('쌈지길', '서울 종로구 인사동길 44', {
               refund: 'some',
-              refundNote: '仁寺洞多数挂「Tax Refund」标志的店铺可退（单笔满 ₩15,000，需护照原件）；无统一退税机，Ssamziegil 内部分店铺可退。',
+              refundNote: '部分挂「Tax Refund」标志的店铺可退（满 ₩15,000，需护照原件）；无统一退税机。',
               station: '안국역 6 号出口 步行约 5 分钟',
             }),
           ],
@@ -1253,20 +1187,20 @@ const TRIP = {
           title: '晚餐 · 二选一（广藏市场 / 清进玉）',
           kr: '저녁 · 광장시장 / 청진옥',
           body: [
-            P('', 'A 广藏市场在仁寺洞东侧（步行约 15–18 分钟或打车 5 分钟）；B 清进玉在仁寺洞南侧、清溪川旁（步行约 10 分钟）。吃完都顺路接清溪川散步。'),
+            P('', 'A 广藏市场在仁寺洞东侧（步行 15–18 分钟或打车 5 分钟）；B 清进玉在南侧清溪川旁（步行约 10 分钟）。'),
             MEAL([
               {
                 name: '广藏市场',
                 kr: '광장시장',
                 note: '小吃集中 · 备现金',
                 img: 'm_bindaetteok', imgCap: '绿豆煎饼配米酒（빈대떡·막걸리，示意）',
-                desc: ['1904 年开业的传统市场：顺熙家绿豆煎饼（순희네 빈대떡）、母女麻药紫菜包饭（마약김밥）、生拌牛肉（육회）都值得试；多数摊位收现金，建议两人分着吃。', '周日部分摊位休息，但主要小吃摊大多营业；17:15 到可少排队。'],
-                tra: ['从 쌈지길 步行约 15–18 分钟，或打车约 5 分钟（₩5,000）；吃完步行约 5 分钟到 청계천。'],
+                desc: ['1904 年开业的传统市场：顺熙家绿豆煎饼（순희네 빈대떡）、麻药紫菜包饭（마약김밥）、生拌牛肉（육회）；多数摊位收现金。'],
+                tra: ['쌈지길 步行 15–18 分钟或打车 5 分钟；吃完步行 5 分钟到 청계천。'],
                 addr: ADDR('광장시장', '서울 종로구 창경궁로 88', {station: '종로5가역(钟路5街站) 8 号出口 步行约 3 分钟'}),
                 food: {
                   score: [['小红书', '首尔市场美食热推'], ['携程', '4.5 左右']],
-                  price: '绿豆煎饼拼盘 ₩12,000 · 麻药紫菜包饭 ₩4,000–5,000 · 生拌牛肉 ₩15,000 起 · 米酒 ₩3,000',
-                  book: '不接受预约，现场找位；建议备现金',
+                  price: '绿豆煎饼 ₩12,000 · 麻药紫菜包饭 ₩4,000–5,000 · 生拌牛肉 ₩15,000 起',
+                  book: '不接受预约，现场找位；备现金',
                   xhs: [
                     {t: '广藏市场超全美食攻略', u: 'https://www.xiaohongshu.com/discovery/item/68bd1b09000000001d02d9d1'},
                     {t: '顺熙家绿豆煎饼', u: 'https://www.xiaohongshu.com/discovery/item/63730bd3000000002203b37d'},
@@ -1278,13 +1212,13 @@ const TRIP = {
                 kr: '청진옥',
                 note: '1937 年老店 · 清汤不辣',
                 img: 'm_haejangguk', imgCap: '解酒汤（해장국，示意）',
-                desc: ['1937 年开业的牛血解酒汤老店（首尔未来遗产），清汤配牛血、牛肚和豆芽，基础版不辣，辣酱自己加；晚上还有白切肉等小菜。', '位置就在清溪川与光化门/钟阁之间，适合作为广藏市场之外的安静选择。'],
-                tra: ['从 쌈지길 步行约 10 分钟；吃完步行约 3–5 分钟到 청계천，沿溪散步到 광교/청계광장。'],
-                addr: ADDR('청진옥', '서울 종로구 종로3길 32', {station: '광화문역(光化门站, 5 号线) 11 号出口 步行约 1 分钟 / 종각역 1 号出口 步行约 5 分钟 · ☎ 02-735-1690'}),
+                desc: ['1937 年开业的牛血解酒汤老店（首尔未来遗产），清汤不辣、辣酱自己加。'],
+                tra: ['쌈지길 步行约 10 分钟；吃完步行 3–5 分钟到 청계천。'],
+                addr: ADDR('청진옥', '서울 종로구 종로3길 32', {station: '광화문역 11 号出口 步行约 1 分钟 / 종각역 1 号出口 步行约 5 分钟 · ☎ 02-735-1690'}),
                 food: {
                   score: [['本地', '1937 年老店 · 首尔未来遗产'], ['小红书', '光化门解酒汤老店推荐']],
-                  price: '한우 해장국 ₩12,000 · 특 ₩15,000 · 수육 ₩35,000 起',
-                  book: '不接受预约，现场入座；每天 06:00–22:00（L.O. 21:30）；不吃内脏可以点餐时说明',
+                  price: '한우 해장국 ₩12,000 · 특 ₩15,000',
+                  book: '不接受预约；每天 06:00–22:00（L.O. 21:30）；不吃内脏可提前说明',
                   xhs: [
                     {t: '光化门解酒汤老店 청진옥', u: 'https://www.xiaohongshu.com/discovery/item/63c545aa000000001f0034a0'},
                     {t: '探店｜光化门美食 청진옥', u: 'https://www.xiaohongshu.com/discovery/item/614d5bbf00000000210352b4'},
@@ -1301,8 +1235,8 @@ const TRIP = {
           title: '清溪川夜灯 · 回酒店',
           kr: '청계천 · 호텔 복귀',
           body: [
-            P('', '从广藏市场步行约 5 分钟（或清进玉步行 3–5 分钟）到清溪川，沿溪往西散步到广桥/清溪广场（约 20 分钟，冬季有灯饰）；再步行到钟阁站乘 1 号线回酒店。'),
-            TRA('地铁 1 号线：종각역(钟阁站) → 서울역(首尔站)，2 站（经 시청역 市厅站），约 5 分钟，₩1,550/人。'),
+            P('', '从广藏市场步行 5 分钟（或清进玉 3–5 分钟）到清溪川，沿溪往西走到广桥/清溪广场（约 20 分钟）；再到 종각역 乘 1 号线回酒店。'),
+            TRA('地铁 1 号线：종각역(钟阁站) → 서울역(首尔站)，2 站约 5 分钟，₩1,550/人。'),
             ADDR('청계천', '서울 종로구 청계천로', {station: '종로5가역 / 종각역 步行约 5 分钟'}),
           ],
           photo: 'cheonggye',
@@ -1315,7 +1249,7 @@ const TRIP = {
     {
       id: 'day4', no: '04', date: '01.04 · 周一', accent: '#3f6b9e',
       title: '清晨返程 · 09:35 仁川 T2 起飞',
-      sub: '05:30 退房，6001 路机场巴士或 AREX 06:40–07:00 到 T2，留足值机、退税与安检时间。',
+      sub: '05:30 退房；6001 路或 AREX 06:40–07:00 到 T2；09:35 起飞',
       items: [
         {
           time: '05:30',
@@ -1323,11 +1257,10 @@ const TRIP = {
           kr: '호텔 체크아웃 · 인천공항 이동',
           cost: {label: '机场交通（每人）', krw: '6001 路 ₩17,000', cny: 'AREX 约 ₩5,350', note: '出租车约 ₩55,000–70,000/车'},
           body: [
-            TRA('方案 A · 6001 路机场巴士（行李多推荐）：서울역버스환승센터(首尔站巴士换乘中心，서울역 1 号出口旁 3 号站台) → 인천공항 제2터미널(仁川机场 T2，地下 1 层 29 号站台)，约 80 分钟；05:28 / 05:41 / 05:54 班次，约 06:50–07:15 到 T2。',
-                '方案 B · 机场铁路 AREX 一般列车：서울역(首尔站) → 인천공항2터미널역(仁川机场 T2 站)，约 66 分钟，约 ₩5,350/人；首班 05:20，建议乘 05:30 / 05:38 班次，约 06:36–06:44 到。',
-                '方案 C · 出租车：酒店门口 → 인천공항 T2，约 55–75 分钟，₩55,000–70,000（含过路费），约 06:30–06:45 到。'),
-            P('注意：', '酒店地下连接通道 06:00 才开放，清晨需从地面走到 서울역 12 号出口进站（约 3–5 分钟）。前一晚可在前台确认 6001 路站台位置，或请酒店帮忙叫车。'),
-            SMALL('6001 路在首尔站上车可刷交通卡或现金；若从机场回市区，需先在售票处/自助机买票。'),
+            TRA('6001 路机场巴士：서울역버스환승센터(首尔站巴士换乘中心，서울역 1 号出口旁 3 号站台) → 인천공항 제2터미널(仁川机场 T2，地下 1 层 29 号站台)，约 80 分钟；05:28 / 05:41 / 05:54 班次，约 06:50–07:15 到。',
+                'AREX 一般列车：서울역(首尔站) → 인천공항2터미널역，约 66 分钟，约 ₩5,350/人；建议 05:30 / 05:38 班次，约 06:36–06:44 到。',
+                '出租车：酒店 → 인천공항 T2，55–75 分钟，₩55,000–70,000。'),
+            P('注意：', '酒店地下通道 06:00 才开放，清晨从地面走到 서울역 12 号出口（3–5 分钟）；前一晚可请前台确认站台或叫车。'),
           ],
           photo: 'seoul_station',
           cap: '首尔站旧站房夜景（示意）',
@@ -1337,10 +1270,10 @@ const TRIP = {
           title: '仁川国际机场 T2 · 值机、退税与早餐',
           kr: '인천국제공항 제2여객터미널 · 체크인 · 세금환급',
           body: [
-            P('值机：', '09:35 起飞，建议 06:45–07:05 到达 T2 出发层 3 层；找到航司柜台办理值机与托运（国际航班一般起飞前 3 小时开放柜台，起飞前 60 分钟关闭）。'),
-            P('退税：', 'T2 出发层 3 层 F·G 值机柜台附近有 24 小时自助退税机：先扫护照与退税单，被抽检再到旁边海关柜台核验；安检后 3 层免税区（249 / 253 / 270 号登机口附近）领退税款，或退到支付宝/微信。退税商品先别托运，随身携带以备检查。'),
-            P('早餐 · 二选一（都在 T2 内）：', 'A. 安检前 3 层出发大厅的咖啡/面包店（스타벅스、파리바게뜨 等，赶时间拿了就走）；B. 过安检后 4 层餐饮区（韩式汤饭、面食、快餐，座位多，时间充裕再选）。以 T2 当日营业为准。'),
-            P('时间线：', '07:00 值机 → 07:35 安检与出境 → 08:00 早餐/免税店 → 08:50 到登机口 → 09:35 起飞。'),
+            P('值机：', '06:45–07:05 到出发层 3 层办值机托运（起飞前 60 分钟关闭）。'),
+            P('退税：', '3 层 F·G 值机区附近 24 小时自助退税机，先扫码再托运；安检后 3 层免税区（249 / 253 / 270 登机口附近）领退税款。'),
+            P('早餐 · 二选一：', 'A 安检前 3 层咖啡/面包店（스타벅스、파리바게뜨 等）；B 安检后 4 层餐饮区。'),
+            P('时间线：', '07:00 值机 → 07:35 安检 → 08:00 早餐/免税店 → 08:50 登机口 → 09:35 起飞。'),
             ADDR('인천국제공항 제2여객터미널', '인천광역시 중구 공항로 272', {station: '机场铁路 인천공항2터미널역 直达 · 出发层 3F'}),
           ],
           photo: 'arex',
@@ -1351,8 +1284,8 @@ const TRIP = {
           title: '航班起飞 · 返回大连',
           kr: '항공편 출발 · 다롄 행',
           body: [
-            P('', '09:35（韩国时间）从仁川 T2 起飞，约 09:50 抵达大连周水子国际机场（北京时间，以实际航班为准）。提前确认登机口与登机时间。'),
-            SMALL('仁川 T2 → 大连：飞行约 1 小时 15 分，时差 −1 小时。祝一路平安。'),
+            P('', '09:35 起飞，约 09:50 抵达大连周水子机场（北京时间，以实际航班为准）。'),
+            SMALL('飞行约 1 小时 15 分，时差 −1 小时。'),
           ],
           art: 'plane',
         },
@@ -1498,8 +1431,8 @@ function galleryHtml(g){
 function renderAlt(a){
   const src = a.photo && typeof IMG !== 'undefined' ? IMG[a.photo] : '';
   const bodyId = a.id ? `${a.id}-body` : '';
-  return `<aside class="altplan"${a.id ? ` id="${esc(a.id)}"` : ''} data-alt>
-    <div class="altplan-head"><span class="altplan-badge">${esc(a.badge || '备选行程')}</span><h3 class="altplan-title">${esc(a.title)}</h3><span class="altplan-kr" lang="ko">${esc(a.kr || '')}</span><button type="button" class="alt-toggle" data-toggle-alt aria-expanded="true"${bodyId ? ` aria-controls="${esc(bodyId)}"` : ''}>收起内容 ▴</button></div>
+  return `<aside class="altplan collapsed"${a.id ? ` id="${esc(a.id)}"` : ''} data-alt>
+    <div class="altplan-head"><span class="altplan-badge">${esc(a.badge || '备选行程')}</span><h3 class="altplan-title">${esc(a.title)}</h3><span class="altplan-kr" lang="ko">${esc(a.kr || '')}</span><button type="button" class="alt-toggle" data-toggle-alt aria-expanded="false"${bodyId ? ` aria-controls="${esc(bodyId)}"` : ''}>展开备选内容 ▾</button></div>
     ${a.sub ? `<p class="altplan-sub">${esc(a.sub)}</p>` : ''}
     <div class="altplan-collapsible"${bodyId ? ` id="${esc(bodyId)}"` : ''}>
       <div class="altplan-body">${renderBody(a.body)}</div>
@@ -1567,35 +1500,6 @@ function renderDays(){
       </div>
       ${d.alt ? renderAlt(d.alt) : ''}
     </section>`).join('');
-}
-
-function renderAddresses(){
-  const seen = new Set();
-  const rows = [];
-  function collect(body, title){
-    (body || []).forEach(b => {
-      const addrs = [];
-      if (b && b.__addr) addrs.push(b.__addr);
-      if (b && b.__meal) b.__meal.forEach(m => { if (m.addr && m.addr.__addr) addrs.push(m.addr.__addr); });
-      addrs.forEach(a => {
-        if (!seen.has(a.addr)){ seen.add(a.addr); rows.push({...a, from: title}); }
-      });
-    });
-  }
-  TRIP.days.forEach(d => {
-    d.items.forEach(it => collect(it.body, it.title));
-    if (d.alt) collect(d.alt.body, d.alt.title);
-  });
-  document.getElementById('addrList').innerHTML = rows.map(r => `
-    <div class="addr-row">
-      <button type="button" class="addr-row-main" data-copy="${esc(r.addr)}" title="点击复制韩文地址">
-        <span class="lbl">${esc(r.from)}</span>
-        <span class="krname" lang="ko">${esc(r.name)}</span>
-        ${r.refund && RF_LABEL[r.refund] ? `<span class="rf rf-${r.refund}">${RF_LABEL[r.refund]}</span>` : ''}
-        <span class="kraddr" lang="ko">${esc(r.addr)}</span>
-      </button>
-      <button type="button" class="btn-copy" data-copy="${esc(r.addr)}" data-label="已复制" title="复制韩文地址">${IC_COPY}<span>复制</span></button>
-    </div>`).join('');
 }
 
 /* =====================================================================
@@ -1706,7 +1610,6 @@ if (typeof IMG !== 'undefined' && IMG.hero){
   if (ha) ha.innerHTML = '<img src="' + IMG.hero + '" alt="景福宫黄昏与韩服游客">';
 }
 renderDays();
-renderAddresses();
 initScrollSpy();
 </script>
 </body>
