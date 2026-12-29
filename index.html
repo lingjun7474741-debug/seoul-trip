@@ -131,6 +131,7 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
 .tra{margin-top:12px;display:flex;gap:9px;align-items:flex-start;background:#f1f2ec;border:1px solid #e2e5dc;border-radius:10px;padding:9px 12px}
 .tra-tag{flex:none;font-size:12px;font-weight:800;color:#fff;background:var(--green-2);border-radius:5px;padding:1px 7px;margin-top:2px;letter-spacing:.05em}
 .tra-lines{font-size:13.5px;line-height:1.75;color:#39423e;min-width:0}
+.tra-lines>div+div{margin-top:10px;padding-top:10px;border-top:1px dashed #d5dad0}
 
 /* ---------- address / shop block ---------- */
 .addr{margin-top:12px;background:#f2efe8;border:1px solid #e3ded3;border-radius:12px;padding:12px 14px}
@@ -284,12 +285,29 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
   html{scroll-behavior:auto}
   *{transition:none!important;animation:none!important}
 }
+@page{size:A4;margin:11mm 9mm}
 @media print{
-  .topbar,.toast,.addr-actions,.map-mobile-hint,.alt-toggle{display:none!important}
-  .altplan-collapsible{display:block!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html{scroll-behavior:auto}
   body{background:#fff}
-  .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .t-item{break-inside:avoid}
+  .topbar,.toast,.addr-actions,.alt-toggle,.map-mobile-hint,.ic{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .hero{margin-top:0;box-shadow:none}
+  .altplan-collapsible{display:block!important}
+  #days .day{break-before:page}
+  .day-head,.sec-head,.t-title,.meal-head,.frow{break-after:avoid}
+  /* 概览压缩到第 1 页 */
+  .hero{padding:24px 28px;grid-template-columns:1.15fr .85fr;gap:20px}
+  .hero h1{font-size:34px;margin:6px 0 6px}
+  .hero-tag{font-size:16px}
+  .facts{margin-top:8px;gap:8px}
+  .fact{padding:8px 12px}
+  .fact-v{font-size:14.5px;margin-top:1px}
+  .sec-head{margin:16px 0 0}
+  .map-card{margin-top:8px;max-width:430px}
+  .map-legend{padding:7px 12px 8px;font-size:11px;gap:4px 12px}
+  .addr,.food,.tra,.t-fig,.gallery,.g-item,.altplan-fig{break-inside:avoid}
+  .addr-text{border-bottom:none}
 }
 </style>
 </head>
@@ -567,7 +585,7 @@ const TRIP = {
           cost: {label: 'AREX 一般列车 · 每人', krw: '约 ₩5,350', cny: '', note: 'T-money 直接刷卡进站，2 人约 ₩10,700'},
           body: [
             TRA('机场铁路 AREX 一般列车（공항철도 일반열차）：인천공항2터미널역(仁川机场2号航站楼站) → 서울역(首尔站)，约 66 分钟，5–10 分钟一班；14:30–14:45 上车。',
-                '备选 · 6001 路机场巴士（공항리무진 6001）：T2 地下 1 层 29 号乘车区 → 서울역버스환승센터(首尔站巴士换乘中心)，约 80 分钟，₩17,000/人。'),
+                '备选 · 6001 路机场巴士（공항리무진 6001）：T2 地下 1 层 29 号站台 → 동자동(东子洞) 站（酒店旁约 60 米），约 80 分钟，₩17,000/人；T2 上车需先在 B1 售票处/自助机买票。'),
             P('到酒店：', '首尔站 12 号出口（서울역 12번 출구）地下通道直达酒店 B2/B1，步行 3–8 分钟；19 层大堂办入住。'),
             ADDR('포포인츠 바이 쉐라톤 조선, 서울역', '서울 용산구 한강대로 366', {station: '서울역 12번 출구 地下通道直达（约 3 分钟）'}),
             SMALL('Four Points by Sheraton Josun, Seoul Station · 大堂在 19 层'),
@@ -1208,13 +1226,14 @@ const TRIP = {
           kr: '호텔 체크아웃 · 인천공항 이동',
           cost: {label: '机场交通（每人）', krw: '6001 路 ₩17,000', cny: 'AREX 约 ₩5,350', note: '出租车约 ₩55,000–70,000/车'},
           body: [
-            TRA('6001 路机场巴士：서울역버스환승센터(首尔站巴士换乘中心，서울역 1 号出口旁 3 号站台) → 인천공항 제2터미널(仁川机场 T2，地下 1 层 29 号站台)，约 80 分钟；05:28 / 05:41 / 05:54 班次，约 06:50–07:15 到。',
+            TRA('6001 路机场巴士（推荐，酒店旁上车）：포포인츠쉐라톤(갈월동) 站（정류장 03012，酒店前 한강대로 中央公交道站台，步行约 3 分钟）→ 인천공항 제2터미널(仁川机场 T2，地下 1 层 29 号站台)，约 75–85 分钟；05:18 / 05:30 / 05:43 / 05:56 班次，约 06:40–07:20 到。上车刷 T-money 或现金。',
+                '备选上车点：서울역버스환승센터 3번 승강장（首尔站巴士换乘中心 3 号站台，编号 02003，走首尔站地下通道）→ T2，约 80 分钟；05:28 / 05:41 / 05:54 班次。注：서울역 3번출구 旧站（02665）已于 2026 年 11 月停用，不要再去那里等车。',
                 'AREX 一般列车：서울역(首尔站) → 인천공항2터미널역，约 66 分钟，约 ₩5,350/人；建议 05:30 / 05:38 班次，约 06:36–06:44 到。',
                 '出租车：酒店 → 인천공항 T2，55–75 分钟，₩55,000–70,000。'),
-            P('注意：', '酒店地下通道 06:00 才开放，清晨从地面走到 서울역 12 号出口（3–5 分钟）；前一晚可请前台确认站台或叫车。'),
+            P('注意：', '酒店地下通道 06:00 才开放，清晨走地面到站台；前一晚可请前台确认 6001 上车点或帮忙叫车。'),
           ],
-          photo: 'seoul_station',
-          cap: '首尔站旧站房夜景（示意）',
+          photo: 'bus_6001',
+          cap: '6001 路机场巴士（实拍，往仁川机场方向）',
         },
         {
           time: '06:45',
@@ -1576,6 +1595,7 @@ window.IMG = {
   airport_t2: "photos/airport_t2.webp",
   arex: "photos/arex.webp",
   bukchon: "photos/bukchon.webp",
+  bus_6001: "photos/bus_6001.webp",
   cathedral: "photos/cathedral.webp",
   cheonggye: "photos/cheonggye.webp",
   clinic_route1: "photos/clinic_route1.webp",
