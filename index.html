@@ -207,6 +207,12 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
 .alt-toggle{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:4px;padding:5px 12px;font-size:12.5px;font-weight:700;color:var(--ink-soft);background:#fffdf9;border:1px solid #d6d0c3;border-radius:999px;cursor:pointer;transition:border-color .15s,color .15s,background .15s;line-height:1.5}
 .alt-toggle:hover{border-color:var(--blue);color:var(--blue)}
 .altplan.collapsed .altplan-collapsible{display:none}
+/* 男生陪同块：显眼外框 + 实心按钮 */
+.altplan.bro{border:2px solid #3f6b9e;background:#f5f9fd;box-shadow:0 10px 26px rgba(63,107,158,.15)}
+.altplan.bro .altplan-badge{background:#8a6a34}
+.altplan.bro .alt-toggle{background:#3f6b9e;border-color:#3f6b9e;color:#fff;padding:6px 14px;font-size:13px}
+.altplan.bro .alt-toggle:hover{background:#335a87;border-color:#335a87;color:#fff}
+.timeline > .altplan{margin-top:18px;margin-bottom:10px}
 
 /* ---------- photo gallery (路线图) ---------- */
 .gallery{margin-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -539,6 +545,7 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
        GALLERY({photo:'键名', cap:'图注'}, {...})      多张配图（并排，3:4 竖图）
        PENDING('한국어', '说明')                     地址待补充
    - photo 为 IMG 里的键名（见文件顶部 IMG），没有对应图片时会自动改用 art 插画
+   - day.asides: [{after:'17:00', cls:'bro', badge, title, kr, btnOpen, btnClose, sub, body:[...]}]   插在对应时间条目之后的折叠卡片
    ===================================================================== */
 let IMG = window.IMG || {};   // 图片数据在页面末尾注入；先渲染文字，再补图片
 const SHOW_DRAFT_BADGE = false;
@@ -600,7 +607,7 @@ const TRIP = {
           body: [
             P('', '放好行李后出发，留 30–40 分钟缓冲；到店报预约姓名并出示护照。'),
             TRA('出租车：酒店 → 청담루틴의원（학동로 501），约 30–45 分钟，₩15,000–22,000。',
-                '地铁：서울역(首尔站, 1 号线) → 종로3가역(钟路3街站, 换 3 号线) → 고속터미널역(高速巴士客运站, 换 7 号线) → 청담역(清潭站) 9 号出口，约 45 分钟。'),
+                '地铁（更快，1 次换乘）：서울역(首尔站, 4 号线) → 총신대입구(이수)역(总神大入口·梨水站, 换 7 号线) → 청담역(清潭站) 9 号出口，约 30–35 分钟，₩1,550/人。'),
             P('时间紧的话：', '若 14:40 后才出关，行李寄存前台，16:00 直接打车去诊所，回来再办入住。'),
           ],
         },
@@ -689,6 +696,24 @@ const TRIP = {
             P('', '从市厅/钟阁回酒店约 5–10 分钟（或 1–2 站地铁）。早点休息；术后 24 小时内不饮酒、不汗蒸。'),
           ],
         },
+      ],
+      asides: [
+        {
+          after: '17:00', id: 'bro', cls: 'bro', badge: '男生备选 · 陪同指南',
+          title: '老婆大人做项目时，男生可去的地方', kr: '청담역 주변 · 남성 추천',
+          btnOpen: '展开查看男生去处 ▾', btnClose: '收起内容 ▴',
+          sub: '治疗约 60–90 分钟。下面几家都在清潭站步行 10 分钟内：先喝杯咖啡，再逛买手店或运动店，结束前 10 分钟回诊所即可。',
+          body: [
+            P('咖啡 · 走路 2 分钟：', ''),
+            ADDR('스타벅스 청담역점 (Starbucks)', '서울 강남구 삼성로 709', {station: '청담역(清潭站) 8 号出口 约 50 米 · 07:00–22:00 · 有插座，适合坐着等'}),
+            ADDR('브라운브레드 청담성당점 (Brown Bread)', '서울 강남구 삼성로134길 8, 1층', {station: '청담역 9 号出口 步行约 2 分钟（和诊所同侧）· 08:30–18:00 · 英式面包/司康，座位少建议外带'}),
+            P('买手店 · 步行约 8–10 分钟：', ''),
+            ADDR('비이커 청담 (Beaker Cheongdam)', '서울 강남구 압구정로 408', {station: '청담역 9 号出口 步行约 8–10 分钟（或打车 3 分钟）· 11:00–20:00 · 服饰/鞋/小物选物店；隔壁 압구정로 416 是 10꼬르소꼬모'}),
+            P('运动服饰 · 步行约 6 分钟：', ''),
+            ADDR('아디다스골프 청담직영점 (Adidas Golf)', '서울 강남구 삼성로 772, 로데오플라자 1층', {station: '청담역 9 号出口 步行约 6 分钟（约 500 米）· 10:30–21:00 · 高尔夫服饰/鞋帽'}),
+            P('男生也能顺便做的项目（想的话）：', '预约或到店时问前台当天能否加做 营养针 / 输液（영양주사 · 수액，常见如 마늘주사、신데렐라 주사）以及基础皮肤管理、脱毛等——是否提供与价格以诊所当天确认为准，建议预约时一并问好。'),
+          ],
+        }
       ],
     },
 
@@ -1401,8 +1426,10 @@ function galleryHtml(g){
 function renderAlt(a){
   const src = a.photo && typeof IMG !== 'undefined' ? IMG[a.photo] : '';
   const bodyId = a.id ? `${a.id}-body` : '';
-  return `<aside class="altplan collapsed"${a.id ? ` id="${esc(a.id)}"` : ''} data-alt>
-    <div class="altplan-head"><span class="altplan-badge">${esc(a.badge || '备选行程')}</span><h3 class="altplan-title">${esc(a.title)}</h3><span class="altplan-kr" lang="ko">${esc(a.kr || '')}</span><button type="button" class="alt-toggle" data-toggle-alt aria-expanded="false"${bodyId ? ` aria-controls="${esc(bodyId)}"` : ''}>展开备选内容 ▾</button></div>
+  const btnOpen = a.btnOpen || '展开备选内容 ▾';
+  const btnClose = a.btnClose || '收起内容 ▴';
+  return `<aside class="altplan collapsed${a.cls ? ' ' + esc(a.cls) : ''}"${a.id ? ` id="${esc(a.id)}"` : ''} data-alt>
+    <div class="altplan-head"><span class="altplan-badge">${esc(a.badge || '备选行程')}</span><h3 class="altplan-title">${esc(a.title)}</h3><span class="altplan-kr" lang="ko">${esc(a.kr || '')}</span><button type="button" class="alt-toggle" data-toggle-alt data-open="${esc(btnOpen)}" data-close="${esc(btnClose)}" aria-expanded="false"${bodyId ? ` aria-controls="${esc(bodyId)}"` : ''}>${esc(btnOpen)}</button></div>
     ${a.sub ? `<p class="altplan-sub">${esc(a.sub)}</p>` : ''}
     <div class="altplan-collapsible"${bodyId ? ` id="${esc(bodyId)}"` : ''}>
       <div class="altplan-body">${renderBody(a.body)}</div>
@@ -1466,7 +1493,7 @@ function renderDays(){
         </div>
       </header>
       <div class="timeline">
-        ${d.items.map(renderItem).join('')}
+        ${d.items.map(it => renderItem(it) + (d.asides || []).filter(a => a.after === it.time).map(a => renderAlt(a)).join('')).join('')}
       </div>
       ${d.alt ? renderAlt(d.alt) : ''}
     </section>`).join('');
@@ -1543,7 +1570,7 @@ document.addEventListener('click', e => {
     if (box){
       const collapsed = box.classList.toggle('collapsed');
       tg.setAttribute('aria-expanded', String(!collapsed));
-      tg.textContent = collapsed ? '展开备选内容 ▾' : '收起内容 ▴';
+      tg.textContent = collapsed ? (tg.dataset.open || '展开备选内容 ▾') : (tg.dataset.close || '收起内容 ▴');
     }
     return;
   }
