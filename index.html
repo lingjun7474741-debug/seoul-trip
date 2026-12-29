@@ -61,11 +61,18 @@ section{scroll-margin-top:74px}
 .hero-art svg,.hero-art img{width:100%;height:auto;display:block}
 
 /* ---------- facts ---------- */
-.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
-.fact{background:#f1eee7;border:1px solid #e5e1d8;border-radius:12px;padding:14px 16px}
-.fact-k{font-size:12.5px;color:var(--green-2);font-weight:700;letter-spacing:.02em}
-.fact-v{font-size:16px;font-weight:800;margin-top:4px;color:var(--ink);line-height:1.45}
-.fact-s{font-size:13.5px;color:var(--ink-soft);margin-top:1px}
+/* ---------- daily transit summary ---------- */
+.transit{display:grid;gap:10px;margin-top:10px}
+.tcard{background:#f1eee7;border:1px solid #e5e1d8;border-radius:12px;padding:10px 14px;display:grid;gap:6px}
+.tcard-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tday{font-size:11.5px;font-weight:800;color:#fff;background:var(--dc,#2b4a42);border-radius:5px;padding:1px 8px;letter-spacing:.03em;line-height:1.6}
+.tdate{font-size:12.5px;font-weight:700;color:var(--ink-soft)}
+.tline{display:flex;align-items:center;gap:4px 6px;flex-wrap:wrap;font-size:13px;line-height:1.55;color:var(--ink)}
+.lb{flex:none;display:inline-block;font-size:10.5px;font-weight:800;color:#fff;border-radius:4px;padding:1px 6px;letter-spacing:.02em;line-height:1.6;white-space:nowrap}
+.lb-1{background:#0052a4}.lb-2{background:#00a84d}.lb-3{background:#e3701a}.lb-4{background:#0090c4}.lb-7{background:#6b7600}.lb-arex{background:#2f7f95}.lb-bus{background:#8a6a34}.lb-walk{background:#5f7a68}.lb-taxi{background:#6b6f7a}
+.arr{color:var(--muted);font-weight:700;font-size:12px}
+.tt{font-weight:600}
+.tm{margin-left:auto;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
 
 /* ---------- section heads ---------- */
 .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:46px 0 4px}
@@ -213,6 +220,11 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
 .altplan.bro .alt-toggle{background:#3f6b9e;border-color:#3f6b9e;color:#fff;padding:6px 14px;font-size:13px}
 .altplan.bro .alt-toggle:hover{background:#335a87;border-color:#335a87;color:#fff}
 .timeline > .altplan{margin-top:18px;margin-bottom:10px}
+/* 浪漫生日晚宴：玫瑰金外框 + 实心按钮 */
+.altplan.bday{border:2px solid #9c4a55;background:#fdf7f6;box-shadow:0 10px 26px rgba(156,74,85,.16)}
+.altplan.bday .altplan-badge{background:#a8792e}
+.altplan.bday .alt-toggle{background:#9c4a55;border-color:#9c4a55;color:#fff;padding:6px 14px;font-size:13px}
+.altplan.bday .alt-toggle:hover{background:#823b46;border-color:#823b46;color:#fff}
 
 /* ---------- photo gallery (路线图) ---------- */
 .gallery{margin-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -261,10 +273,8 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
   .hero{padding:26px 22px;grid-template-columns:1fr;gap:20px;border-radius:16px}
   .hero h1{font-size:31px}
   .hero-tag{font-size:16.5px}
-  .facts{grid-template-columns:1fr}
-  .fact{display:grid;grid-template-columns:98px 1fr;column-gap:10px;align-items:center;padding:10px 14px}
-  .fact-k{grid-row:1/3}
-  .fact-v{margin-top:0;font-size:15.5px}
+  .tcard{padding:9px 12px}
+  .tline{font-size:12.5px}
   .sec-head{margin-top:38px}
   .sec-title{font-size:21px}
   .t-fig .ph{aspect-ratio:16/10}
@@ -303,15 +313,24 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
   #days .day{break-before:page}
   .day-head,.sec-head,.t-title,.meal-head,.frow{break-after:avoid}
   /* 概览压缩到第 1 页 */
-  .hero{padding:24px 28px;grid-template-columns:1.15fr .85fr;gap:20px}
-  .hero h1{font-size:34px;margin:6px 0 6px}
-  .hero-tag{font-size:16px}
-  .facts{margin-top:8px;gap:8px}
-  .fact{padding:8px 12px}
-  .fact-v{font-size:14.5px;margin-top:1px}
-  .sec-head{margin:16px 0 0}
-  .map-card{margin-top:8px;max-width:430px}
-  .map-legend{padding:7px 12px 8px;font-size:11px;gap:4px 12px}
+  .hero{padding:14px 22px;grid-template-columns:1.35fr .65fr;gap:16px}
+  .hero h1{font-size:30px;margin:4px 0 4px}
+  .hero-tag{font-size:14.5px}
+  .hero-sub{font-size:12px;margin-top:4px}
+  .hero-date{font-size:12px}
+  .transit{margin-top:5px;gap:4px}
+  .tcard{padding:4px 9px;gap:1px;border-radius:8px}
+  .tcard-head{gap:6px}
+  .tday{font-size:9.5px;padding:0 5px;line-height:1.5}
+  .tdate{font-size:10px}
+  .tline{font-size:9.5px;line-height:1.35;gap:1px 4px}
+  .lb{font-size:8.5px;padding:0 4px;line-height:1.5}
+  .arr{font-size:9px}
+  .tm{font-size:9px}
+  .sec-head{margin:10px 0 0}
+  .sec-title{font-size:19px}
+  .map-card{margin-top:5px;max-width:330px}
+  .map-legend{padding:5px 10px 6px;font-size:9.5px;gap:3px 10px}
   .addr,.food,.tra,.t-fig,.gallery,.g-item,.altplan-fig{break-inside:avoid}
   .addr-text{border-bottom:none}
 }
@@ -415,26 +434,34 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
       </div>
     </div>
 
-    <div class="facts">
-      <div class="fact">
-        <div class="fact-k">抵达 · 1月1日</div>
-        <div class="fact-v">13:15 仁川 T2 落地</div>
-        <div class="fact-s">11:00 大连起飞（北京时间）· <span lang="ko">인천국제공항 제2여객터미널</span></div>
+    <div class="sec-head transit-head">
+      <h2 class="sec-title">每日交通</h2>
+      <span class="sec-sub">线路 · 站点 · 时间，一眼看懂怎么坐车</span>
+    </div>
+    <div class="transit">
+      <div class="tcard" style="--dc:#8a6a34">
+        <div class="tcard-head"><span class="tday">Day 1</span><span class="tdate">1/1 周五 · 机场 → 酒店 → 清潭</span></div>
+        <div class="tline"><span class="lb lb-arex">AREX</span><span class="tt">인천공항2터미널역 → 서울역</span><span class="tm">66 分 · 12 号出口地下通道到酒店</span></div>
+        <div class="tline"><span class="lb lb-4">4号线</span><span class="arr">→</span><span class="lb lb-7">7号线</span><span class="tt">서울역 → 총신대입구(이수) → 청담역 9 号出口</span><span class="tm">30–35 分</span></div>
+        <div class="tline"><span class="lb lb-1">1号线</span><span class="tt">시청역 / 종각역 → 서울역</span><span class="tm">1–2 站</span></div>
       </div>
-      <div class="fact">
-        <div class="fact-k">医美 · 1月1日</div>
-        <div class="fact-v">17:00 清潭 Lutin 皮肤科</div>
-        <div class="fact-s" lang="ko">청담루틴의원 · 울쎄라(超声刀) + 보톡스(肉毒)</div>
+      <div class="tcard" style="--dc:#9c4a55">
+        <div class="tcard-head"><span class="tday">Day 2</span><span class="tdate">1/2 周六 · 明洞 · 南大门</span></div>
+        <div class="tline"><span class="lb lb-4">4号线</span><span class="tt">서울역 ⇄ 명동역 8 号出口</span><span class="tm">2 站 · 6 分</span></div>
+        <div class="tline"><span class="lb lb-walk">步行</span><span class="tt">明洞 → 乐天 → 新世界 → 南大门</span><span class="tm">各 5–10 分</span></div>
+        <div class="tline"><span class="lb lb-taxi">打车</span><span class="tt">南大门 / 乙支路 → 남산케이블카</span><span class="tm">10–15 分</span></div>
       </div>
-      <div class="fact">
-        <div class="fact-k">住宿 · 3晚</div>
-        <div class="fact-v">首尔站朝昕福朋喜来登</div>
-        <div class="fact-s"><span lang="ko">포포인츠 바이 쉐라톤 조선, 서울역</span> · 서울역 12번 출구</div>
+      <div class="tcard" style="--dc:#3d6b57">
+        <div class="tcard-head"><span class="tday">Day 3</span><span class="tdate">1/3 周日 · 景福宫 · 钟路</span></div>
+        <div class="tline"><span class="lb lb-1">1号线</span><span class="arr">→</span><span class="lb lb-3">3号线</span><span class="tt">서울역 → 종로3가 → 경복궁역 4 号出口</span><span class="tm">20–25 分</span></div>
+        <div class="tline"><span class="lb lb-walk">步行</span><span class="tt">景福宫 → 北村 → 三清洞 → 仁寺洞</span><span class="tm">各 5–15 分</span></div>
+        <div class="tline"><span class="lb lb-1">1号线</span><span class="tt">종각역 → 서울역</span><span class="tm">2 站 · 5 分</span></div>
       </div>
-      <div class="fact">
-        <div class="fact-k">返程 · 1月4日</div>
-        <div class="fact-v">09:35 仁川 T2 起飞</div>
-        <div class="fact-s" lang="ko">인천국제공항 제2여객터미널 출발</div>
+      <div class="tcard" style="--dc:#3f6b9e">
+        <div class="tcard-head"><span class="tday">Day 4</span><span class="tdate">1/4 周一 · 仁川 T2 返程</span></div>
+        <div class="tline"><span class="lb lb-bus">6001</span><span class="tt">포포인츠쉐라톤(갈월동) → 인천공항 T2</span><span class="tm">05:43 / 05:56 · 约 80 分</span></div>
+        <div class="tline"><span class="lb lb-arex">AREX</span><span class="tt">서울역 → 인천공항2터미널역</span><span class="tm">05:30 / 05:38 · 66 分</span></div>
+        <div class="tline"><span class="lb lb-taxi">打车</span><span class="tt">酒店 → 인천공항 T2</span><span class="tm">55–75 分</span></div>
       </div>
     </div>
 
@@ -1236,6 +1263,24 @@ const TRIP = {
           photo: 'cheonggye',
           cap: '清溪川（黄昏）',
         },
+      ],
+      asides: [
+        {
+          after: '17:15', id: 'birthday', cls: 'bday', badge: '生日加选 · 1/3 晚餐',
+          title: '浪漫生日晚宴', kr: '목석정 · 삼청동 한옥 다이닝',
+          btnOpen: '展开查看生日餐厅 ▾', btnClose: '收起内容 ▴',
+          sub: '想在 1 月 3 日晚上给另一半过个正式生日：把当晚的广藏市场 / 清进玉换成这家北村巷子里的韩屋韩定食，走完下午行程步行就到。100% 预约制，至少提前 3 天订。',
+          body: [
+            P('', '木石情（목석정）是北村·三清洞巷子里的韩屋套餐餐厅：当天从市场进货，5 道式韩定食（小食、生鲜、热菜、锅饭、甜点），有 2–4 人独立包间「해밀재」，安静适合纪念日。'),
+            ADDR('목석정 (木石情)', '서울 종로구 팔판길 29, 1층', {station: '안국역 2 号出口 步行约 15 分钟 / 경복궁역 4 号出口 乘 마을버스 01A · ☎ 0507-1330-1074'}),
+            P('价位：', '5 道式 맡김차림：목 ₩48,000 / 석 ₩68,000 / 정 ₩98,000（每人，同桌需选同款）；可加传统酒配餐；包间「해밀재」另收 ₩30,000，自带酒每瓶 ₩30,000。'),
+            P('预约：', '100% 预约制（2–8 人）：Naver 예약 / CatchTable / Creatrip，至少提前 3 天、每人定金 ₩30,000（정 ₩40,000）；预订时可备注生日（小惊喜以店家为准）。'),
+            P('时间：', '周日 12:00–21:30（14:00–17:00 休息，L.O. 21:00）；建议订 18:00–18:30，吃完走到 안국역 约 15 分钟。'),
+            TRA('从三清洞 / 北村：Onion 安国、쌈지길 步行约 10–15 分钟；打车约 5 分钟。',
+                '回酒店：안국역(3 号线) → 종로3가역(换 1 号线) → 서울역，约 20 分钟；打车约 15 分钟。'),
+            SMALL('注：部分平台显示周一/周二休息、周日正常营业；出发前在 Naver 예약 再确认一次。'),
+          ],
+        }
       ],
     },
 
