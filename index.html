@@ -220,6 +220,7 @@ p.src{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
 .altplan.bro .alt-toggle{background:#3f6b9e;border-color:#3f6b9e;color:#fff;padding:6px 14px;font-size:13px}
 .altplan.bro .alt-toggle:hover{background:#335a87;border-color:#335a87;color:#fff}
 .timeline > .altplan{margin-top:18px;margin-bottom:10px}
+.day-head + .altplan{margin-top:20px;margin-bottom:28px}
 /* 浪漫生日晚宴：玫瑰金外框 + 实心按钮 */
 .altplan.bday{border:2px solid #9c4a55;background:#fdf7f6;box-shadow:0 10px 26px rgba(156,74,85,.16)}
 .altplan.bday .altplan-badge{background:#a8792e}
@@ -766,7 +767,7 @@ const TRIP = {
         }
       ],
       alt: {
-        id: 'planb', cls: 'planb', badge: '备选路线 · PLAN B',
+        id: 'planb', cls: 'planb', altTop: true, badge: '备选路线 · PLAN B',
         title: '机场直达皮肤科 · 不进城先做项目',
         kr: '인천공항 T2 → 청담루틴의원',
         btnOpen: '展开查看备选路线 ▾', btnClose: '收起内容 ▴',
@@ -1438,10 +1439,11 @@ function renderDays(){
           <p class="day-sub">${esc(d.sub)}</p>
         </div>
       </header>
+      ${d.alt && d.alt.altTop ? renderAlt(d.alt) : ''}
       <div class="timeline">
         ${d.items.map(it => renderItem(it) + (d.asides || []).filter(a => a.after === it.time).map(a => renderAlt(a)).join('')).join('')}
       </div>
-      ${d.alt ? renderAlt(d.alt) : ''}
+      ${d.alt && !d.alt.altTop ? renderAlt(d.alt) : ''}
     </section>`).join('');
 }
 
